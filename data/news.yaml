@@ -1,4 +1,44 @@
 news:
+  - date: 2026-11-28
+    type: research
+    title:
+      en: "UK AISI finds agent-monitor miss rates can vary from 0.2% to 23%"
+      fr: "L’AISI britannique mesure des taux d’échec de 0,2 % à 23 % pour un même moniteur d’agents"
+    description:
+      en: "The UK AI Security Institute found that the same LLM-based monitor missed between 0.2% and 23% of successful synthetic attacks depending on how attacks were generated and optimized. AISI says synthetic evaluations cannot by themselves assure safe deployment and recommends layered safeguards."
+      fr: "L’AI Security Institute britannique constate qu’un même moniteur fondé sur un LLM laisse passer de 0,2 % à 23 % des attaques synthétiques réussies selon leur mode de génération et d’optimisation. L’AISI estime que ces évaluations ne suffisent pas à garantir un déploiement sûr et recommande des garde-fous en couches."
+    link: https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading
+
+  - date: 2026-11-26
+    type: update
+    title:
+      en: "SAP reportedly considers at least 10,000 cuts in an AI restructuring"
+      fr: "SAP envisagerait au moins 10 000 suppressions de postes dans une restructuration liée à l’IA"
+    description:
+      en: "Reuters relays a Bloomberg report that SAP is considering at least 10,000 job cuts in an AI-driven restructuring; Reuters could not independently verify the report and SAP declined to comment. The case highlights the gap between AI productivity plans and their workforce consequences."
+      fr: "Reuters relaie une information de Bloomberg selon laquelle SAP envisagerait au moins 10 000 suppressions de postes dans une restructuration liée à l’IA ; Reuters n’a pas pu la vérifier indépendamment et SAP n’a pas commenté. Le dossier illustre l’écart entre plans de productivité par l’IA et conséquences sociales."
+    link: https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/
+
+  - date: 2026-11-26
+    type: update
+    title:
+      en: "US chip controls and anti-distillation measures pressure Chinese AI labs"
+      fr: "Les contrôles américains sur les puces et la distillation mettent les laboratoires chinois sous pression"
+    description:
+      en: "Reuters reports that tighter US chip restrictions and efforts to curb model distillation could slow Chinese frontier-model development. The pressure may also accelerate domestic hardware substitution and reinforces that open-weight competition now depends on compute access as much as model design."
+      fr: "Reuters rapporte que le durcissement des restrictions américaines sur les puces et la lutte contre la distillation pourraient ralentir les modèles chinois de pointe. Cette pression peut aussi accélérer la substitution par du matériel local et confirme que la compétition open-weight dépend autant de l’accès au calcul que de l’architecture des modèles."
+    link: https://www.reuters.com/technology/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-2026-11-26/
+
+  - date: 2026-11-28
+    type: update
+    title:
+      en: "AI-assisted shopping traffic doubles as US Black Friday online sales hit $13.1 billion"
+      fr: "Le trafic d’achat assisté par IA double tandis que les ventes en ligne du Black Friday atteignent 13,1 milliards de dollars"
+    description:
+      en: "Adobe Analytics data cited in press coverage puts US Black Friday online sales at a record $13.1 billion, up about 11% year on year, while traffic from AI-assisted shopping tools reportedly doubled. The figures show measurable consumer adoption, though traffic growth does not by itself prove conversion or incremental revenue."
+      fr: "Les données Adobe Analytics citées par la presse évaluent les ventes en ligne du Black Friday aux États-Unis à un record de 13,1 milliards de dollars, en hausse d’environ 11 % sur un an, tandis que le trafic issu d’outils d’achat assistés par IA aurait doublé. Ces chiffres montrent une adoption mesurable, sans prouver à eux seuls la conversion ni le revenu incrémental."
+    link: https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/
+
   - date: 2026-11-27
     type: update
     title:
