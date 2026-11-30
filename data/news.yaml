@@ -1,4 +1,44 @@
 news:
+  - date: 2026-11-29
+    type: update
+    title:
+      en: "Amazon reportedly expands its challenge to Nvidia with custom AI chips"
+      fr: "Amazon renforcerait sa concurrence avec Nvidia grâce à ses propres puces IA"
+    description:
+      en: "Bloomberg reports that Amazon is positioning its in-house AI accelerators as a broader alternative to Nvidia hardware. The move could lower AWS inference and training costs, but enterprises still need to assess software portability and ecosystem maturity."
+      fr: "Bloomberg rapporte qu’Amazon positionne ses accélérateurs IA internes comme une alternative plus large aux puces Nvidia. Cette stratégie pourrait réduire les coûts d’entraînement et d’inférence sur AWS, mais les entreprises doivent encore évaluer la portabilité logicielle et la maturité de l’écosystème."
+    link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5
+
+  - date: 2026-11-29
+    type: update
+    title:
+      en: "China Telecom trains an AI model on Huawei chips amid tighter US controls"
+      fr: "China Telecom entraîne un modèle IA sur des puces Huawei face au durcissement américain"
+    description:
+      en: "South China Morning Post reports that China Telecom trained an AI model using Huawei hardware as US export controls tighten access to advanced accelerators. The case illustrates the rapid build-out of a parallel Chinese compute stack and the growing importance of hardware-software co-design."
+      fr: "Le South China Morning Post rapporte que China Telecom a entraîné un modèle IA avec du matériel Huawei alors que les contrôles américains limitent l’accès aux accélérateurs avancés. Le cas illustre l’essor rapide d’une pile de calcul chinoise parallèle et l’importance croissante de la co-conception matériel-logiciel."
+    link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blE?oc=5
+
+  - date: 2026-11-28
+    type: update
+    title:
+      en: "OpenAI countersues Apple in escalating AI trade-secret dispute"
+      fr: "OpenAI contre-attaque Apple dans un litige croissant sur les secrets industriels IA"
+    description:
+      en: "Reuters reports that OpenAI has countersued Apple, alleging theft of trade secrets in an escalating legal dispute. The case puts employee mobility, confidential model-development know-how and partnership governance under sharper scrutiny."
+      fr: "Reuters rapporte qu’OpenAI a contre-attaqué Apple en justice, l’accusant de vol de secrets industriels dans un litige qui s’intensifie. L’affaire place la mobilité des talents, le savoir-faire confidentiel lié aux modèles et la gouvernance des partenariats sous surveillance accrue."
+    link: https://www.reuters.com/legal/litigation/openai-countersues-apple-stealing-trade-secrets-2026-11-28/
+
+  - date: 2026-11-26
+    type: research
+    title:
+      en: "Nemotron 3.5 Parse advances open document AI with open data and faster inference"
+      fr: "Nemotron 3.5 Parse fait progresser l’IA documentaire ouverte avec données ouvertes et inférence accélérée"
+    description:
+      en: "A Hugging Face technical post details open data, fine-tuning recipes and faster inference for NVIDIA's Nemotron 3.5 Parse document-understanding stack. The release is relevant to enterprise RAG pipelines where provenance, controllability and deployment cost matter as much as benchmark accuracy."
+      fr: "Un article technique de Hugging Face détaille les données ouvertes, recettes de fine-tuning et optimisations d’inférence de la pile de compréhension documentaire Nemotron 3.5 Parse de NVIDIA. Cette publication intéresse les pipelines RAG d’entreprise, où provenance, contrôle et coût de déploiement comptent autant que les benchmarks."
+    link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNbmJRZmM3dmtCT3lfcFlzNkpMbHhHYkY1SlI4VUZDRU8wYWMybk1mYXJuTTU3N2ZwdkhKZ0NNZXRuQjdPTGhWZlotZFgzU3haek91Z3RpOHQydU0tVWhHbzJfdkRVNWhSRmdkUnFEbHVZdjhtdnBqSVB4WU1uMlBZUmloaEQyc0pXWlc0clR3?oc=5
+
   - date: 2026-11-28
     type: research
     title:
