@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-01
+    type: research
+    title:
+      en: "Anthropic reports a theoretical weakness in quantum-resistant encryption"
+      fr: "Anthropic signale une faiblesse théorique dans un chiffrement résistant au quantique"
+    description:
+      en: "Anthropic says AI-assisted research found a theoretical attack on advanced quantum-resistant encryption, while stressing that current deployed systems are not under immediate threat. The episode shows both the research potential of frontier models and the need for coordinated disclosure and cryptographic agility."
+      fr: "Anthropic affirme que des recherches assistées par IA ont identifié une attaque théorique contre un chiffrement avancé résistant au quantique, tout en soulignant l’absence de menace immédiate pour les systèmes déployés. Cet épisode illustre à la fois le potentiel scientifique des modèles de pointe et la nécessité d’une divulgation coordonnée et d’une agilité cryptographique."
+    link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5
+
+  - date: 2026-11-30
+    type: update
+    title:
+      en: "Anthropic and OpenAI call for limits on self-improving advanced AI"
+      fr: "Anthropic et OpenAI appellent à limiter les IA avancées capables de s’auto-améliorer"
+    description:
+      en: "Anthropic CEO Dario Amodei proposed a speed limit on systems that improve themselves, while OpenAI separately argued that people must remain in control of superintelligent systems. The proposals are not yet detailed regulatory frameworks, but they move capability thresholds, evaluation and governance back onto the policy agenda."
+      fr: "Dario Amodei, PDG d’Anthropic, propose une limitation de vitesse pour les systèmes capables de s’améliorer eux-mêmes, tandis qu’OpenAI défend séparément le maintien du contrôle humain sur les systèmes superintelligents. Ces prises de position ne constituent pas encore des cadres réglementaires détaillés, mais replacent seuils de capacité, évaluations et gouvernance au centre du débat."
+    link: https://www.reuters.com/technology/anthropic-ceo-amodei-outlines-plan-put-speed-limit-ai-improving-itself-2026-11-30/
+
+  - date: 2026-11-30
+    type: update
+    title:
+      en: "Mistral releases Clipstral, an open-weight multimodal embedding model"
+      fr: "Mistral publie Clipstral, un modèle d’embedding multimodal open-weight"
+    description:
+      en: "Mistral released Clipstral, a 1.2-billion-parameter research model for searching and aligning text, images and video. Its open weights make it relevant to private enterprise retrieval, but production adoption still requires independent evaluation of licensing, multilingual quality, latency and safety."
+      fr: "Mistral publie Clipstral, un modèle de recherche de 1,2 milliard de paramètres destiné à la recherche et à l’alignement de textes, images et vidéos. Ses poids ouverts intéressent la recherche documentaire privée en entreprise, mais l’adoption en production exige encore une évaluation indépendante de la licence, de la qualité multilingue, de la latence et de la sécurité."
+    link: https://mistral.ai/news/mistral-multimodal-embed
+
+  - date: 2026-12-01
+    type: update
+    title:
+      en: "US financial regulators put cybersecurity and AI on a joint agenda"
+      fr: "Les régulateurs financiers américains placent cybersécurité et IA à leur agenda commun"
+    description:
+      en: "US Treasury Secretary Scott Bessent is reportedly preparing a meeting of financial regulators focused on cybersecurity and AI. The discussion signals growing supervisory attention to model risk, operational resilience, third-party concentration and AI-enabled threats across finance."
+      fr: "Le secrétaire américain au Trésor Scott Bessent préparerait une réunion des régulateurs financiers consacrée à la cybersécurité et à l’IA. Cette initiative signale une attention prudentielle accrue aux risques de modèle, à la résilience opérationnelle, à la concentration des prestataires et aux menaces facilitées par l’IA."
+    link: https://news.google.com/rss/articles/CBMizgFBVV95cUxNOWNSS1RMdFlfdldTQ1c5eFJPM3NSbng3b0YtUjRXbl9FNk9ZemJONFFGMzJCaVlNQ3A4WFdWRm03SmlPang3bU9BZXF0aEFuUlVYeVhfMnVvQ2tvRDdHa1NRNFhCVFhQYl9CS1dBV1ZqbFZEUjFHQlZUZlFGejBRcEZzcEFieDkxV1ZFT2NQT2dWMkFWSTA0STV3WGRrenJjTXgyMG5GdUl3RWhVYmlEZmk1ZWtYQU5sXzNTV0NSNXN3eldVazREcTVFR0tGQQ?oc=5
+
   - date: 2026-11-29
     type: update
     title:
