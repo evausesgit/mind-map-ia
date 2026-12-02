@@ -1,5 +1,45 @@
 news:
   - date: 2026-12-01
+    type: update
+    title:
+      en: "Amazon releases Ergo, a frontier open-weight model for coding agents"
+      fr: "Amazon publie Ergo, un modèle frontier open-weight pour les agents de code"
+    description:
+      en: "Amazon released Ergo as a fully open-weight reasoning model for software engineering and enterprise agents. Amazon reports 74.2% on DeepSWE and an average $1.41 per task on its internal AI SWE evaluation; those vendor-run results still require independent validation."
+      fr: "Amazon publie Ergo, un modèle de raisonnement à poids entièrement ouverts destiné au génie logiciel et aux agents d’entreprise. Amazon annonce 74,2 % sur DeepSWE et un coût moyen de 1,41 dollar par tâche sur son évaluation interne AI SWE ; ces résultats fournisseur doivent encore être validés indépendamment."
+    link: https://www.aboutamazon.com/amazon-ergo
+
+  - date: 2026-12-02
+    type: update
+    title:
+      en: "Google says selling AI chips has not weakened its model race"
+      fr: "Google affirme que la vente de ses puces IA n’a pas affaibli sa course aux modèles"
+    description:
+      en: "Google infrastructure chief Amin Vahdat said offering the company’s AI accelerators externally has not constrained its own model development. The strategy turns custom silicon into both an internal advantage and a cloud product, increasing competition with Nvidia while raising questions about capacity allocation and vendor concentration."
+      fr: "Amin Vahdat, responsable de l’infrastructure de Google, affirme que la commercialisation externe des accélérateurs IA du groupe n’a pas limité ses propres modèles. Cette stratégie transforme les puces maison en avantage interne et en produit cloud, accentuant la concurrence avec Nvidia tout en posant la question de l’allocation de capacité et de la concentration des fournisseurs."
+    link: https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/
+
+  - date: 2026-12-01
+    type: update
+    title:
+      en: "Canada detects cyber intrusions involving AI-enabled tools"
+      fr: "Le Canada détecte des intrusions cyber utilisant des outils assistés par IA"
+    description:
+      en: "Canada said it detected unauthorized activity on government digital networks by attackers apparently using AI-enabled tools and may temporarily take public services offline. The incident reinforces the need for identity hardening, rapid containment and tested continuity plans."
+      fr: "Le Canada indique avoir détecté une activité non autorisée sur des réseaux numériques publics, menée par des attaquants qui utiliseraient des outils assistés par IA, et pourrait interrompre temporairement certains services. L’incident renforce la nécessité de durcir les identités, d’accélérer le confinement et de tester les plans de continuité."
+    link: https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/
+
+  - date: 2026-12-02
+    type: update
+    title:
+      en: "South Korea plans a government-led public AI service for December 15"
+      fr: "La Corée du Sud prévoit un service public d’IA piloté par l’État le 15 décembre"
+    description:
+      en: "South Korea will launch a government-led AI service for the public on December 15, according to Science and ICT Minister Bae Kyung-hoon. The initiative moves sovereign AI into a citizen-facing service and will test procurement, data governance, safety and accountability at scale."
+      fr: "La Corée du Sud lancera le 15 décembre un service d’IA destiné au public et piloté par l’État, selon le ministre des Sciences et des TIC Bae Kyung-hoon. L’initiative fait passer l’IA souveraine à un service aux citoyens et mettra à l’épreuve les achats publics, la gouvernance des données, la sécurité et la responsabilité à grande échelle."
+    link: https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/
+
+  - date: 2026-12-01
     type: research
     title:
       en: "Anthropic reports a theoretical weakness in quantum-resistant encryption"
