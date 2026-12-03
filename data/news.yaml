@@ -1,4 +1,34 @@
 news:
+  - date: 2026-12-02
+    type: update
+    title:
+      en: "AWS brings Anthropic and OpenAI models into customer data centers"
+      fr: "AWS déploie les modèles d’Anthropic et d’OpenAI dans les datacenters clients"
+    description:
+      en: "AWS AI Factories can now run Anthropic Claude and OpenAI models through Amazon Bedrock on dedicated, AWS-managed infrastructure located in customers’ own data centers. The offer targets regulated and sovereignty-sensitive workloads, but still requires scrutiny of control boundaries, upgrades, telemetry and vendor dependency."
+      fr: "AWS AI Factories permet désormais d’exécuter des modèles Claude d’Anthropic et d’OpenAI via Amazon Bedrock sur une infrastructure dédiée, gérée par AWS et installée dans les datacenters des clients. L’offre vise les charges réglementées ou sensibles à la souveraineté, mais exige une analyse des frontières de contrôle, des mises à jour, de la télémétrie et de la dépendance fournisseur."
+    link: https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
+
+  - date: 2026-12-02
+    type: update
+    title:
+      en: "OpenAI and Salesforce deepen agentic workflow integration"
+      fr: "OpenAI et Salesforce approfondissent l’intégration des workflows agentiques"
+    description:
+      en: "OpenAI and Salesforce expanded their partnership so permitted CRM workflows can be used inside ChatGPT and OpenAI’s dots environment through an updated plugin. The integration moves enterprise agents closer to systems of record, making permissions, audit logs, human approval and data minimization central design requirements."
+      fr: "OpenAI et Salesforce étendent leur partenariat afin que des workflows CRM autorisés puissent être utilisés dans ChatGPT et l’environnement dots d’OpenAI via un plugin actualisé. Cette intégration rapproche les agents des systèmes d’enregistrement, plaçant les permissions, les journaux d’audit, la validation humaine et la minimisation des données au cœur de la conception."
+    link: https://openai.com/index/expanding-our-salesforce-partnership/
+
+  - date: 2026-12-02
+    type: research
+    title:
+      en: "NSA flags a significant AI-related threat to encryption, but not an immediate systemic break"
+      fr: "La NSA signale une menace IA importante pour le chiffrement, sans rupture systémique immédiate"
+    description:
+      en: "The US NSA said discoveries by leading AI companies pose a significant threat to encryption, while a US assessment did not describe an immediate, widespread compromise of deployed systems. The warning strengthens the case for cryptographic inventories, algorithm agility and coordinated migration planning rather than panic-driven replacement."
+      fr: "La NSA américaine estime que des découvertes de grandes entreprises d’IA constituent une menace importante pour le chiffrement, sans conclure à une compromission immédiate et généralisée des systèmes déployés. L’alerte renforce la nécessité d’inventorier les usages cryptographiques, d’assurer l’agilité algorithmique et de planifier les migrations de façon coordonnée."
+    link: https://www.reuters.com/legal/litigation/us-says-ai-advances-do-not-pose-immediate-widespread-threat-encryption-2026-12-02/
+
   - date: 2026-12-01
     type: update
     title:
