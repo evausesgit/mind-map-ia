@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-04
+    type: update
+    title:
+      en: "Qwen 4 brings a 1M-token multimodal open-weight model to local deployment"
+      fr: "Qwen 4 propose un modèle multimodal open-weight à contexte d’un million de tokens pour le déploiement local"
+    description:
+      en: "Alibaba’s Qwen team released Qwen4-35B-A3B under Apache 2.0: a multimodal mixture-of-experts model with about 35 billion main parameters, 3.8 billion active per token and a native one-million-token context window. Day-one support spans Transformers, llama.cpp, vLLM and SGLang, but vendor benchmarks still require independent validation on enterprise workloads."
+      fr: "L’équipe Qwen d’Alibaba publie Qwen4-35B-A3B sous licence Apache 2.0 : un modèle multimodal mixture-of-experts d’environ 35 milliards de paramètres principaux, dont 3,8 milliards actifs par token, avec un contexte natif d’un million de tokens. Le support dès le lancement couvre Transformers, llama.cpp, vLLM et SGLang, mais les benchmarks fournisseur doivent encore être validés indépendamment sur des charges d’entreprise."
+    link: https://huggingface.co/blog/qwen4
+
+  - date: 2026-12-03
+    type: update
+    title:
+      en: "DeepSeek defines limits for future open-weight releases"
+      fr: "DeepSeek fixe des limites à ses futures publications open-weight"
+    description:
+      en: "DeepSeek said it may withhold its most advanced models from public download when safety risks, including cyber misuse, exceed its release thresholds. The move shows that open-weight policy is becoming capability- and risk-dependent rather than an automatic commitment for every frontier model."
+      fr: "DeepSeek indique qu’il pourra ne pas rendre ses modèles les plus avancés téléchargeables lorsque les risques de sûreté, notamment de mésusage cyber, dépasseront ses seuils de publication. Cette évolution montre que la politique open-weight devient dépendante des capacités et des risques plutôt qu’un engagement automatique pour chaque modèle frontier."
+    link: https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/
+
+  - date: 2026-12-03
+    type: update
+    title:
+      en: "New York regulator opens inquiry into consumer-facing financial AI agents"
+      fr: "Le régulateur new-yorkais ouvre une consultation sur les agents IA financiers destinés aux consommateurs"
+    description:
+      en: "The New York State Department of Financial Services issued a request for information on consumer-facing agentic AI across banks, insurers, fintechs and AI providers. It focuses on delegated transactions, authorization, prompt-injection risk, incorrect advice, unwanted purchases and the safeguards needed before agents can act with little human involvement."
+      fr: "Le New York State Department of Financial Services lance une consultation sur les agents IA destinés aux consommateurs dans les banques, assurances, fintechs et fournisseurs d’IA. Elle porte sur les transactions déléguées, l’autorisation, le risque de prompt injection, les conseils erronés, les achats non souhaités et les garde-fous nécessaires avant qu’un agent puisse agir avec peu d’intervention humaine."
+    link: https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI
+
+  - date: 2026-12-03
+    type: update
+    title:
+      en: "Tech coalition urges faster migration to post-quantum cryptography"
+      fr: "Une coalition technologique appelle à accélérer la migration vers la cryptographie post-quantique"
+    description:
+      en: "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle backed US guidance calling for rapid adoption of NIST post-quantum cryptography standards. The statement does not mean deployed encryption is universally broken, but it raises the priority of cryptographic inventories, algorithm agility and coordinated migration plans."
+      fr: "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle soutiennent les recommandations américaines appelant à adopter rapidement les standards de cryptographie post-quantique du NIST. La déclaration ne signifie pas que le chiffrement déployé est universellement cassé, mais elle rend plus urgents l’inventaire cryptographique, l’agilité algorithmique et les plans de migration coordonnés."
+    link: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+
+  - date: 2026-12-03
+    type: update
+    title:
+      en: "Cognition raises $3 billion at a $78 billion valuation"
+      fr: "Cognition lève 3 milliards de dollars sur une valorisation de 78 milliards"
+    description:
+      en: "AI coding-agent company Cognition raised more than $3 billion at a $78 billion valuation, up more than 60% from the $48 billion valuation reported in September. The round signals continued investor appetite for agentic software, while increasing the pressure to prove durable revenue, compute economics and enterprise control."
+      fr: "Cognition, spécialiste des agents IA de développement logiciel, lève plus de 3 milliards de dollars sur une valorisation de 78 milliards, en hausse de plus de 60 % par rapport aux 48 milliards annoncés en septembre. L’opération confirme l’appétit des investisseurs pour les logiciels agentiques, tout en renforçant la pression pour démontrer des revenus durables, une économie de calcul viable et des contrôles adaptés aux entreprises."
+    link: https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/
+
   - date: 2026-12-02
     type: update
     title:
