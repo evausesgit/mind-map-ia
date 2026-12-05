@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-05
+    type: update
+    title:
+      en: "AI-assisted intrusions put identity and monitoring controls under pressure"
+      fr: "Des intrusions assistées par IA mettent sous pression les contrôles d’identité et de surveillance"
+    description:
+      en: "Reuters, citing a New York Times report, says China-linked hackers used AI tools in intrusions affecting US agencies. Details remain developing, but the episode reinforces the need to monitor machine-speed reconnaissance, identity abuse and automated lateral movement rather than treating AI cyber risk as a future scenario."
+      fr: "Reuters, citant le New York Times, rapporte que des pirates liés à la Chine ont utilisé des outils d’IA lors d’intrusions touchant des agences américaines. Les détails restent en cours de confirmation, mais l’épisode renforce la nécessité de surveiller la reconnaissance à vitesse machine, l’abus d’identités et les déplacements latéraux automatisés."
+    link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5
+
+  - date: 2026-12-04
+    type: update
+    title:
+      en: "Chip controls tighten bank scrutiny of Asian AI data-centre financing"
+      fr: "Les contrôles sur les puces renforcent l’examen bancaire du financement des datacenters IA asiatiques"
+    description:
+      en: "Reuters reports that new US chip restrictions are prompting banks to increase due diligence on financing for Asian AI data centres. Lenders must now test hardware availability, export-control exposure, project economics and refinancing risk together rather than treating compute supply as a stable assumption."
+      fr: "Reuters rapporte que de nouvelles restrictions américaines sur les puces conduisent les banques à renforcer leur due diligence sur le financement des datacenters IA en Asie. Les prêteurs doivent désormais évaluer ensemble la disponibilité du matériel, l’exposition aux contrôles export, l’économie des projets et le risque de refinancement."
+    link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5
+
+  - date: 2026-12-04
+    type: update
+    title:
+      en: "MiniMax launches M4 by API and promises open weights"
+      fr: "MiniMax lance M4 par API et promet la publication des poids"
+    description:
+      en: "MiniMax launched its M4 frontier model through APIs and said open weights will follow. Reports describe a model optimized for non-Nvidia hardware, but its vendor benchmarks, final licence and the exact timing of weight availability still need independent confirmation before enterprise adoption."
+      fr: "MiniMax lance son modèle frontier M4 via API et annonce que les poids seront publiés ultérieurement. Les premiers comptes rendus décrivent un modèle optimisé pour du matériel non-Nvidia, mais les benchmarks fournisseur, la licence finale et le calendrier précis doivent être confirmés avant toute adoption en entreprise."
+    link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPUC01UEc3c0lPMWZtbkxxOTg1WGxnS05oeWppaG9YTEhIYXNCUWdoZkM1MENWVHRRb1laMzNraS1STTlGbzVWMWwyQmdnZkVHOWJHYVhfNWRmc29vM3NpMTltUFZXTm80R256S3dHUXVvSE56a3ktenl0b3hGaDUwejhHSmV3bFFGdDFsTlpYNTB2UFA2cHp1WHJzazhzSTlKcmp6WkdwZGFCbS13Y1lBNm50dFpqWlRYMUdYNmNhRV9VS0dUVWp2ZzZIaw?oc=5
+
+  - date: 2026-12-04
+    type: update
+    title:
+      en: "OpenAI revenue-target report triggers a wider AI market repricing"
+      fr: "Un retard sur les objectifs de revenus d’OpenAI provoque une réévaluation du marché de l’IA"
+    description:
+      en: "The Wall Street Journal reported that OpenAI was trailing internal year-end revenue targets, while Reuters and Bloomberg linked the report to a broader sell-off in AI-related shares. The figures are reported, not company-confirmed, but the reaction highlights how infrastructure valuations depend on rapid monetisation and sustained utilisation."
+      fr: "Le Wall Street Journal rapporte qu’OpenAI serait en retard sur ses objectifs internes de revenus de fin d’année ; Reuters et Bloomberg relient cette information à un repli plus large des valeurs liées à l’IA. Les chiffres ne sont pas confirmés par l’entreprise, mais la réaction montre combien les valorisations d’infrastructure dépendent d’une monétisation rapide et d’une utilisation soutenue."
+    link: https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5
+
+  - date: 2026-12-04
+    type: research
+    title:
+      en: "ECB frames AI as a productivity opportunity with financial-stability conditions"
+      fr: "La BCE présente l’IA comme une opportunité de productivité sous conditions de stabilité financière"
+    description:
+      en: "The ECB published a policy speech on AI’s opportunity for the euro area and the central bank. For financial institutions, the strategic message is to connect productivity gains with model governance, workforce transition, operational resilience and concentration-risk controls."
+      fr: "La BCE publie une intervention sur les opportunités offertes par l’IA pour la zone euro et la banque centrale. Pour les institutions financières, le message stratégique est de relier les gains de productivité à la gouvernance des modèles, à la transition des métiers, à la résilience opérationnelle et au contrôle du risque de concentration."
+    link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnZiQjEtdHF2eHk4bm9Wa2FZeHhDVWtkZm42RXFWVTJ0UkRlQTdlczdlNHN5aU5vU3JzRkNwOFc5NHpTa1RlUmxvZS1qcFpvNGpJSmJSVXdoeTVzUXBmMWgwT2V3SVN4cXVYeUxpMDVfSmZXdHRick12b2lVaU02QmhxMU51aXdMSUE?oc=5
+
   - date: 2026-12-04
     type: update
     title:
