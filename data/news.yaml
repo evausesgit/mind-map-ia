@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-06
+    type: update
+    title:
+      en: "AI valuation concerns deepen as Nvidia leads a Wall Street sell-off"
+      fr: "Les inquiétudes sur les valorisations IA s’intensifient avec le repli de Nvidia à Wall Street"
+    description:
+      en: "Reuters reports a sharp Wall Street decline led by renewed concerns around Nvidia and the AI investment cycle. The move reinforces a market shift from capacity announcements toward evidence of utilisation, pricing power and durable returns on infrastructure spending."
+      fr: "Reuters rapporte un net repli de Wall Street, alimenté par de nouvelles inquiétudes autour de Nvidia et du cycle d’investissement dans l’IA. Le mouvement confirme le passage d’un récit de capacités à une exigence de preuves sur l’utilisation, le pouvoir de fixation des prix et le rendement durable des dépenses d’infrastructure."
+    link: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZGZLbWxReFVjRXdQZnRKa0wzR3dHa3VqYXF5NENkUFlBd1pyXzZFUWdoelJPdkkxejZncjRzSkF2aV9mZHcwbDFNSlZhUlE?oc=5
+
+  - date: 2026-12-05
+    type: update
+    title:
+      en: "Anthropic and OpenAI say they are accelerating AI safeguards"
+      fr: "Anthropic et OpenAI disent accélérer la mise en œuvre de garde-fous IA"
+    description:
+      en: "Anthropic and OpenAI said they are speeding up implementation of safety measures as frontier capabilities and scrutiny increase. For enterprise buyers, public commitments are useful but need to be translated into model-specific controls, release documentation, incident processes and independently testable evidence."
+      fr: "Anthropic et OpenAI affirment accélérer la mise en œuvre de mesures de sûreté à mesure que progressent les capacités frontier et la pression réglementaire. Pour les entreprises, ces engagements doivent être traduits en contrôles propres à chaque modèle, documentation de version, procédures d’incident et éléments vérifiables indépendamment."
+    link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5
+
+  - date: 2026-12-05
+    type: update
+    title:
+      en: "NSA warning pushes browsers toward new cryptographic defaults"
+      fr: "Une alerte de la NSA pousse les navigateurs vers de nouveaux standards cryptographiques"
+    description:
+      en: "Reuters reports that Google and Mozilla are moving away from a widely used cryptographic standard after an NSA warning, while US agencies and technology groups press for faster post-quantum migration. The immediate lesson is crypto-agility: firms need an inventory of algorithms, certificates and dependencies before a forced transition."
+      fr: "Reuters rapporte que Google et Mozilla abandonnent progressivement un standard cryptographique largement utilisé après une alerte de la NSA, tandis que les autorités et groupes technologiques américains accélèrent la migration post-quantique. La priorité immédiate est la crypto-agilité : inventorier algorithmes, certificats et dépendances avant une transition contrainte."
+    link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5
+
+  - date: 2026-12-01
+    type: update
+    title:
+      en: "Amazon enters open-weight AI with Ergo for coding and agents"
+      fr: "Amazon entre dans l’IA open-weight avec Ergo pour le code et les agents"
+    description:
+      en: "Amazon introduced Ergo, its first open-weight model, for agentic coding and complex enterprise workloads alongside new AI infrastructure. The release gives AWS a more vertically integrated model-and-chip proposition, but enterprise evaluation still requires independent quality, licence, security and total-cost testing."
+      fr: "Amazon présente Ergo, son premier modèle open-weight, destiné au code agentique et aux charges d’entreprise complexes, parallèlement à de nouvelles infrastructures IA. L’offre renforce l’intégration modèle-puce d’AWS, mais son adoption exige encore des tests indépendants de qualité, licence, sécurité et coût total."
+    link: https://www.aboutamazon.com/news/aws/amazon-ergo-open-weights-ai-model
+
+  - date: 2026-12-05
+    type: update
+    title:
+      en: "MI6 chief warns that AI amplifies hostile influence and security threats"
+      fr: "La cheffe du MI6 avertit que l’IA amplifie les menaces sécuritaires et d’influence"
+    description:
+      en: "Britain’s MI6 chief warned about AI-enabled security risks and Russian misinformation while stressing that conflict with Russia is not inevitable. The message connects model governance with operational resilience: synthetic influence, automated targeting and accelerated cyber operations must be handled as one threat landscape."
+      fr: "La cheffe du MI6 alerte sur les risques sécuritaires liés à l’IA et la désinformation russe, tout en soulignant qu’un conflit avec la Russie n’est pas inéluctable. Le message relie gouvernance des modèles et résilience opérationnelle : influence synthétique, ciblage automatisé et opérations cyber accélérées forment un même paysage de menace."
+    link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5
+
   - date: 2026-12-05
     type: update
     title:
