@@ -2,6 +2,46 @@ news:
   - date: 2026-12-06
     type: update
     title:
+      en: "UK minister rejects a unilateral law to slow frontier AI"
+      fr: "Le ministre britannique écarte une loi unilatérale pour ralentir l’IA frontier"
+    description:
+      en: "UK Business Secretary Jonathan Reynolds said a national law designed to slow frontier AI could cut Britain off from leading models and would be counterproductive. The UK still has no AI-specific statute, intensifying the debate between access to frontier capabilities and enforceable pre-release safety controls."
+      fr: "Le ministre britannique des Entreprises Jonathan Reynolds estime qu’une loi nationale visant à ralentir l’IA frontier pourrait priver le Royaume-Uni des modèles les plus avancés et serait contre-productive. L’absence persistante de loi britannique spécifique à l’IA accentue l’arbitrage entre accès aux capacités de pointe et contrôles de sûreté opposables avant déploiement."
+    link: https://www.bbc.com/news/articles/cwm2j1j8j2g1o
+
+  - date: 2026-12-04
+    type: update
+    title:
+      en: "Qwen4 brings multimodal open weights and a 1M-token context window"
+      fr: "Qwen4 associe poids ouverts multimodaux et contexte d’un million de tokens"
+    description:
+      en: "Alibaba’s Qwen4-35B-A3B is an Apache-2.0 multimodal mixture-of-experts model with about 35 billion main parameters, 3.8 billion active per token and a native 1M-token context window. Day-one support spans Transformers, llama.cpp, vLLM and SGLang, making local evaluation practical, while published benchmarks still require independent validation."
+      fr: "Qwen4-35B-A3B d’Alibaba est un modèle multimodal à mélange d’experts sous licence Apache-2.0, avec environ 35 milliards de paramètres principaux, 3,8 milliards actifs par token et un contexte natif d’un million de tokens. Le support immédiat de Transformers, llama.cpp, vLLM et SGLang facilite les évaluations locales, mais les benchmarks publiés doivent encore être validés indépendamment."
+    link: https://huggingface.co/blog/qwen4
+
+  - date: 2026-12-02
+    type: update
+    title:
+      en: "Gemini 4 Live targets lower-latency voice and real-time translation"
+      fr: "Gemini 4 Live vise une voix à plus faible latence et la traduction en temps réel"
+    description:
+      en: "Google introduced Gemini 4 Live and Live Translate for faster real-time audio, visual assistance and speech translation across more than 70 languages, with over 2,000 voices. The release expands voice-agent possibilities, but enterprise use still requires latency, consent, retention, accent-quality and fallback testing."
+      fr: "Google présente Gemini 4 Live et Live Translate pour accélérer l’audio temps réel, l’assistance visuelle et la traduction vocale dans plus de 70 langues, avec plus de 2 000 voix. Cette évolution élargit les usages des agents vocaux, mais impose encore des tests de latence, consentement, conservation, qualité des accents et solutions de repli."
+    link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+
+  - date: 2026-12-01
+    type: new-feature
+    title:
+      en: "AWS moves agent governance outside the model with Greenlight"
+      fr: "AWS déplace la gouvernance des agents hors du modèle avec Greenlight"
+    description:
+      en: "AWS announced Greenlight in preview, using deterministic rules outside the agent to enforce approved policies, alongside dedicated IAM identities, evaluation and audit evidence for agents. The design is notable for regulated enterprises because it separates model reasoning from authorization and policy enforcement."
+      fr: "AWS annonce Greenlight en préversion : des règles déterministes externes à l’agent appliquent les politiques approuvées, avec identités IAM dédiées, évaluation et preuves d’audit. Cette architecture est particulièrement pertinente en environnement réglementé car elle sépare le raisonnement du modèle de l’autorisation et de l’application des politiques."
+    link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+
+  - date: 2026-12-06
+    type: update
+    title:
       en: "AI valuation concerns deepen as Nvidia leads a Wall Street sell-off"
       fr: "Les inquiétudes sur les valorisations IA s’intensifient avec le repli de Nvidia à Wall Street"
     description:
