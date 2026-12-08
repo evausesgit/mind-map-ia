@@ -1,4 +1,34 @@
 news:
+  - date: 2026-12-08
+    type: update
+    title:
+      en: "California lawmakers target recursive self-improvement in frontier AI"
+      fr: "Des élus californiens ciblent l’auto-amélioration récursive des IA frontier"
+    description:
+      en: "California lawmakers introduced several AI bills, including a proposal to cap compute used by systems that help design their successors and impose a delay before a model trains the next generation. A separate proposal would place state-appointed evaluators in major labs and allow training, use or release to be suspended; the bills still face the full legislative process."
+      fr: "Des élus californiens ont déposé plusieurs textes sur l’IA, dont une proposition visant à plafonner le calcul consacré aux systèmes qui contribuent à concevoir leurs successeurs et à imposer un délai avant qu’un modèle n’entraîne la génération suivante. Un autre texte prévoit des évaluateurs désignés par l’État et la possibilité de suspendre l’entraînement, l’utilisation ou la sortie d’un modèle ; ces propositions doivent encore franchir tout le processus législatif."
+    link: https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html
+
+  - date: 2026-12-07
+    type: update
+    title:
+      en: "US banks face regulatory scrutiny over liability for consumer AI agents"
+      fr: "Les banques américaines sous surveillance sur la responsabilité liée aux agents IA"
+    description:
+      en: "California regulators are examining whether major US banks can shift losses caused by customer-connected AI agents onto consumers. Wells Fargo, JPMorgan, Bank of America and Citi have tightened terms or warnings, while Regulation E generally caps consumer liability for unauthorized electronic transfers at $500, leaving a contested gray area for delegated agents."
+      fr: "Les régulateurs californiens examinent si les grandes banques américaines peuvent transférer aux clients les pertes causées par des agents IA connectés à leurs comptes. Wells Fargo, JPMorgan, Bank of America et Citi ont durci leurs conditions ou avertissements, alors que la Regulation E plafonne généralement à 500 dollars la responsabilité du consommateur pour les virements électroniques non autorisés, créant une zone grise contestée pour les agents délégués."
+    link: https://www.aol.com/articles/us-banks-face-pushback-efforts-100320000.html
+
+  - date: 2026-12-07
+    type: update
+    title:
+      en: "Nvidia, Microsoft, OpenAI and Notion back interoperability for AI agents"
+      fr: "Nvidia, Microsoft, OpenAI et Notion soutiennent l’interopérabilité des agents IA"
+    description:
+      en: "The companies are forming a consortium and committing to expand standards that let AI agents exchange data and context across products. The initiative could reduce agent lock-in and repeated context setup, but enterprises will still need common trust, authorization, provenance and audit controls."
+      fr: "Les entreprises forment un consortium et s’engagent à étendre les standards permettant aux agents IA d’échanger données et contexte entre produits. L’initiative peut réduire le verrouillage fournisseur et la répétition du paramétrage, mais les entreprises auront toujours besoin de contrôles communs de confiance, d’autorisation, de provenance et d’audit."
+    link: https://www.moneycontrol.com/news/business/companies/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful-14098252.html
+
   - date: 2026-12-06
     type: update
     title:
