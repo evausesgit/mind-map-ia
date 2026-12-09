@@ -2,6 +2,46 @@ news:
   - date: 2026-12-08
     type: update
     title:
+      en: "PANAME V1 open-sources privacy audits for AI models"
+      fr: "PANAME V1 ouvre l’audit de confidentialité des modèles d’IA"
+    description:
+      en: "France’s CNIL, ANSSI, Inria and PEReN released the first open-source version of PANAME, a toolkit for testing whether AI models memorize or disclose sensitive training data. It is intended to make privacy evaluations more reproducible for researchers, industry and regulators."
+      fr: "La CNIL, l’ANSSI, Inria et le PEReN ont publié la première version open source de PANAME, un outil qui teste la mémorisation ou la divulgation de données sensibles par les modèles d’IA. Il vise à rendre les évaluations de confidentialité plus reproductibles pour la recherche, l’industrie et les régulateurs."
+    link: https://www.zdnet.fr/actualites/paname-la-confidentialite-des-modeles-dia-passe-au-crible-491099.htm
+
+  - date: 2026-12-07
+    type: update
+    title:
+      en: "Cohere releases open-weight Transcribe 2 and a 450M Nano model"
+      fr: "Cohere publie Transcribe 2 à poids ouverts et un modèle Nano de 450 M"
+    description:
+      en: "Cohere released Transcribe 2, a roughly 2-billion-parameter speech-recognition model, and a 450-million-parameter Nano variant under Apache 2.0. The models support 14 languages, word-level timestamps and local deployment, subject to independent validation on domain-specific audio."
+      fr: "Cohere a publié Transcribe 2, un modèle de reconnaissance vocale d’environ 2 milliards de paramètres, et une variante Nano de 450 millions sous licence Apache 2.0. Les modèles prennent en charge 14 langues, les horodatages par mot et l’exécution locale, sous réserve d’une validation indépendante sur les audios métier."
+    link: https://cohere.com/research/transcribe-2
+
+  - date: 2026-12-07
+    type: update
+    title:
+      en: "LLM-guided attacker compromises three Apereo CAS deployments"
+      fr: "Un attaquant guidé par LLM compromet trois déploiements Apereo CAS"
+    description:
+      en: "CrowdStrike documented an unknown actor using an LLM-guided workflow to compromise three Apereo CAS single-sign-on deployments in five days. One victim reportedly lost about 9,000 MFA secrets, highlighting how AI can compress the time between reconnaissance, adaptation and exploitation without making the campaign fully autonomous."
+      fr: "CrowdStrike a documenté un acteur inconnu utilisant un processus guidé par LLM pour compromettre trois déploiements SSO Apereo CAS en cinq jours. Une victime aurait perdu environ 9 000 secrets MFA, illustrant comment l’IA réduit le temps entre reconnaissance, adaptation et exploitation sans rendre la campagne entièrement autonome."
+    link: https://www.theregister.com/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/
+
+  - date: 2026-12-08
+    type: update
+    title:
+      en: "Chinese AI labs reconsider open weights as cyber risks rise"
+      fr: "Des laboratoires chinois réévaluent l’ouverture des poids face au risque cyber"
+    description:
+      en: "MiniMax said it may withhold the weights of advanced models because of potential cybersecurity capabilities, extending a broader move by Chinese labs to constrain offensive functions. The debate makes cyber evaluations, access tiers and release governance central to open-weight strategy."
+      fr: "MiniMax a indiqué pouvoir retenir les poids de modèles avancés en raison de leurs capacités cyber potentielles, dans le prolongement d’un mouvement plus large de limitation des fonctions offensives par les laboratoires chinois. Les évaluations cyber, les niveaux d’accès et la gouvernance des sorties deviennent centraux dans la stratégie open-weight."
+    link: https://www.scmp.com/tech/tech-trends/article/3374332/can-chinese-ai-companies-curb-cyber-risks-open-weight-models-without-losing-their-edge
+
+  - date: 2026-12-08
+    type: update
+    title:
       en: "California lawmakers target recursive self-improvement in frontier AI"
       fr: "Des élus californiens ciblent l’auto-amélioration récursive des IA frontier"
     description:
