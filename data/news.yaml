@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-10
+    type: update
+    title:
+      en: "Anthropic raises automated-AI-research risk from low to uncertain"
+      fr: "Anthropic relève de faible à incertain le risque lié à la recherche IA automatisée"
+    description:
+      en: "Anthropic changed its assessment of catastrophic risk from AI systems helping train their successors from low to uncertain, citing rapid gains in research automation. The change is a risk classification rather than a prediction, but it raises the bar for monitoring internal model use and capability escalation."
+      fr: "Anthropic a relevé de faible à incertain son évaluation du risque catastrophique lié à des systèmes d’IA contribuant à entraîner leurs successeurs, en raison des progrès rapides de l’automatisation de la recherche. Il s’agit d’une classification de risque, non d’une prédiction, mais elle renforce le besoin de surveiller les usages internes et l’escalade des capacités."
+    link: https://indianexpress.com/article/technology/artificial-intelligence/anthropic-catastrophic-risk-from-automated-ai-research-now-uncertain-11000754/
+
+  - date: 2026-12-10
+    type: update
+    title:
+      en: "UK AISI drafts three technical practices for frontier AI labs"
+      fr: "L’AISI britannique propose trois référentiels techniques pour les laboratoires d’IA frontier"
+    description:
+      en: "The UK AI Security Institute published voluntary drafts covering monitoring of high-risk internal deployments, transparency on AI R&D automation, and risk documentation for high-stakes activities. The documents focus governance attention on model development and internal use, not only public releases."
+      fr: "L’AI Security Institute britannique a publié des projets volontaires portant sur la surveillance des déploiements internes à haut risque, la transparence de l’automatisation de la R&D IA et la documentation des activités sensibles. Ces textes déplacent aussi l’attention de la gouvernance vers le développement et l’usage interne des modèles, pas uniquement leur publication."
+    link: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+
+  - date: 2026-12-10
+    type: update
+    title:
+      en: "Rogo raises $400 million after passing $100 million in ARR"
+      fr: "Rogo lève 400 millions de dollars après avoir dépassé 100 millions d’ARR"
+    description:
+      en: "Finance-focused AI platform Rogo raised a $400 million Series E at a $3.75 billion valuation and says annual recurring revenue has passed $100 million. The company reports use across investment banking, private equity, asset management and wealth management, signalling accelerating demand for domain-specific AI in financial workflows."
+      fr: "Rogo, plateforme IA spécialisée dans la finance, a levé 400 millions de dollars en série E sur une valorisation de 3,75 milliards et affirme avoir dépassé 100 millions de dollars de revenu annuel récurrent. Son adoption annoncée dans la banque d’investissement, le private equity, la gestion d’actifs et la gestion de fortune signale une demande croissante pour l’IA métier."
+    link: https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance
+
+  - date: 2026-12-08
+    type: update
+    title:
+      en: "Reflection completes pretraining of 839B-parameter open-weight Beam 2"
+      fr: "Reflection termine le préentraînement de Beam 2, modèle open-weight de 839 milliards de paramètres"
+    description:
+      en: "Reflection says Beam 2 is an 839-billion-parameter mixture-of-experts model with 39 billion active parameters, trained on 30.7 trillion tokens. The company claims twice the compute efficiency of Beam Base on held-out perplexity, but weights, post-trained checkpoints and independent evaluations are not yet available."
+      fr: "Reflection indique que Beam 2 est un modèle mixture-of-experts de 839 milliards de paramètres, dont 39 milliards actifs, préentraîné sur 30 700 milliards de tokens. L’entreprise revendique une efficacité de calcul doublée face à Beam Base sur la perplexité hors échantillon, mais les poids, les versions post-entraînées et les évaluations indépendantes ne sont pas encore disponibles."
+    link: https://x.com/reflection_ai/status/2130038467321380880
+
   - date: 2026-12-09
     type: update
     title:
