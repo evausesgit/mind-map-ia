@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-11
+    type: update
+    title:
+      en: "OpenAI launches GPT-6.3 Astra with persistent long-running tasks"
+      fr: "OpenAI lance GPT-6.3 Astra avec un mode persistant pour les tâches longues"
+    description:
+      en: "OpenAI positions GPT-6.3 Astra as its new flagship for coding, visual design, engineering and professional work, with native audio/video understanding and a persistent mode. It is rolling out in ChatGPT and Codex; provider benchmarks still require independent, domain-specific validation."
+      fr: "OpenAI présente GPT-6.3 Astra comme son nouveau modèle phare pour le code, la conception visuelle, l’ingénierie et les travaux professionnels, avec compréhension audio/vidéo native et mode persistant. Il arrive dans ChatGPT et Codex ; les benchmarks du fournisseur restent à valider sur des tâches métier."
+    link: https://openai.com/index/introducing-gpt-6-3-astra/
+
+  - date: 2026-12-10
+    type: update
+    title:
+      en: "Google releases Gemini Transcribe 1 and Live 1"
+      fr: "Google publie Gemini Transcribe 1 et Live 1"
+    description:
+      en: "Google says its new speech models support up to eight hours of batch transcription, real-time streaming for voice agents and custom biasing for as many as 1,000 terms. Enterprise evaluation should cover financial vocabulary, speaker attribution, latency, privacy and data residency."
+      fr: "Google annonce jusqu’à huit heures de transcription batch, du streaming temps réel pour les agents vocaux et un biais lexical personnalisable jusqu’à 1 000 termes. L’évaluation en entreprise doit couvrir le vocabulaire financier, l’attribution des locuteurs, la latence, la confidentialité et la résidence des données."
+    link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+
+  - date: 2026-12-11
+    type: research
+    title:
+      en: "Ai2 opens Molmo 3 weights, data and code for spatial vision"
+      fr: "Ai2 ouvre les poids, données et code de Molmo 3 pour la vision spatiale"
+    description:
+      en: "Ai2 released 4B and 8B Molmo 3 model weights alongside training data, code, a vLLM implementation and 11 new datasets and benchmarks. The open artifacts support audit and adaptation of pointing, segmentation and spatial-reasoning capabilities, subject to independent evaluation."
+      fr: "Ai2 publie les poids Molmo 3 en versions 4B et 8B, avec données d’entraînement, code, implémentation vLLM et onze nouveaux jeux de données et benchmarks. Ces artefacts ouverts facilitent l’audit et l’adaptation des capacités de pointage, segmentation et raisonnement spatial, sous réserve d’évaluations indépendantes."
+    link: https://huggingface.co/blog/allenai/molmo3
+
+  - date: 2026-12-11
+    type: research
+    title:
+      en: "GPT-6.3 Astra safety card signals higher cyber capability"
+      fr: "La carte de sécurité de GPT-6.3 Astra signale une capacité cyber accrue"
+    description:
+      en: "OpenAI reports GPT-6.3 Astra solved 29.5% of targets at its highest observed reasoning budget in one cyber evaluation, versus 22.7% for GPT-6.2 Astra and 13.6% for GPT-6 Astra. The result is protocol-specific, but supports renewed least-privilege, isolation and monitoring reviews when models are upgraded."
+      fr: "OpenAI indique que GPT-6.3 Astra a résolu 29,5 % des cibles au budget de raisonnement observé le plus élevé dans une évaluation cyber, contre 22,7 % pour GPT-6.2 Astra et 13,6 % pour GPT-6 Astra. Ce résultat dépend du protocole, mais justifie une nouvelle revue du moindre privilège, de l’isolation et de la surveillance à chaque changement de modèle."
+    link: https://deploymentsafety.openai.com/gpt-6-3-astra
+
   - date: 2026-12-10
     type: update
     title:
