@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-14
+    type: update
+    title:
+      en: "Asian AI trade loses momentum as governments step in"
+      fr: "Le thème boursier de l’IA en Asie s’essouffle tandis que les États interviennent"
+    description:
+      en: "Reuters reports growing investor doubts around Asia’s once-hot AI trade as governments increase their role in the sector. The shift reinforces the need to separate durable earnings and infrastructure demand from policy-supported valuations."
+      fr: "Reuters fait état de doutes croissants autour du thème boursier de l’IA en Asie, tandis que les gouvernements renforcent leur rôle dans le secteur. Cette évolution invite à distinguer les revenus durables et la demande d’infrastructure des valorisations soutenues par la politique industrielle."
+    link: https://www.streetinsider.com/Reuters/Analysis-Doubt+abounds+in+Asias+once-hot+AI+trade+as+governments+step+in/27468818.html
+
+  - date: 2026-12-13
+    type: update
+    title:
+      en: "AI leaders face G20 pressure over cyberattacks and human control"
+      fr: "Les dirigeants de l’IA sous pression au G20 sur les cyberattaques et le contrôle humain"
+    description:
+      en: "Leaders from Australia and the UK urged major AI companies to help counter AI-enabled cyberattacks and keep humans in control of frontier systems during meetings around the Miami G20. The debate is moving from voluntary safety language toward operational cooperation with security agencies and clearer accountability."
+      fr: "Les dirigeants australien et britannique ont demandé aux grandes entreprises d’IA d’aider à contrer les cyberattaques assistées par IA et de maintenir un contrôle humain sur les systèmes frontier lors des réunions autour du G20 de Miami. Le débat évolue des engagements volontaires vers une coopération opérationnelle avec les agences de sécurité et une responsabilité plus claire."
+    link: https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks
+
+  - date: 2026-12-13
+    type: update
+    title:
+      en: "Fed’s Kashkari sees real AI productivity, not a complete bubble"
+      fr: "Kashkari, de la Fed, voit une productivité réelle de l’IA plutôt qu’une bulle totale"
+    description:
+      en: "Minneapolis Fed President Neel Kashkari said he does not currently see the AI industry as a complete bubble, pointing to useful business applications and potential productivity gains. His assessment does not remove valuation or concentration risks, but connects AI investment to the monetary-policy debate on growth and rates."
+      fr: "Neel Kashkari, président de la Fed de Minneapolis, estime que l’industrie de l’IA ne présente pas actuellement les signes d’une bulle totale, citant des usages professionnels utiles et des gains de productivité potentiels. Son analyse n’écarte ni le risque de valorisation ni la concentration, mais relie l’investissement IA au débat monétaire sur la croissance et les taux."
+    link: https://www.msn.com/en-us/money/economy/fed-s-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble/ar-AA2jt6o7
+
+  - date: 2026-12-10
+    type: research
+    title:
+      en: "NVIDIA opens 72 training datasets behind Nemotron 3 and 3.5"
+      fr: "NVIDIA ouvre 72 jeux de données d’entraînement de Nemotron 3 et 3.5"
+    description:
+      en: "NVIDIA says 72 Hugging Face datasets used across seven Nemotron 3 and 3.5 models are publicly available, spanning pretraining, supervised fine-tuning and reinforcement learning. The release improves auditability, although the published data remains a subset of the full training mix."
+      fr: "NVIDIA indique que 72 jeux de données Hugging Face utilisés pour sept modèles Nemotron 3 et 3.5 sont publics, du préentraînement au fine-tuning supervisé et au reinforcement learning. Cette publication améliore l’auditabilité, même si les données ouvertes ne représentent qu’une partie du corpus complet."
+    link: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+
   - date: 2026-12-11
     type: update
     title:
