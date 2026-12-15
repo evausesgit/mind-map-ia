@@ -255,8 +255,10 @@ window.AI_VALUE_CONFIG = {
 
   // ─── Scene durations (seconds of "hold" after each scene's build) ───────
   holds: {
-    ecosystem: 4, ai: 4, lifecycle: 4, investigation: 4, governance: 4, infra: 4,
-    twoDims: 7, levels: 4, maturity: 5, matrix: 4, journey: 4, together: 4, vision: 6,
+    // Seconds the closing caption of each scene stays up; sized so the
+    // English voice-over (data/narration/ai-value-en.yaml) fits each scene.
+    ecosystem: 6.5, ai: 10, lifecycle: 10, investigation: 9.5, governance: 9.5, infra: 4,
+    twoDims: 12, levels: 12.5, maturity: 10, matrix: 11, journey: 6, together: 9, vision: 12.5,
   },
 
   // ═══════════════════════════════════════════════════════════════════════

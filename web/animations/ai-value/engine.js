@@ -382,6 +382,9 @@
     const tip = (el, s) => { if (el && s) el.setAttribute("data-tip", s); };
 
     let t = 0;
+    // Key moments, exposed for the voice-over cue sheet
+    const beats = {};
+    const beat = (k, v) => { beats[k] = +v.toFixed(2); };
 
     // ═════════════════════════════════════════════════════════════════════════
     //  COMPONENT — four-pillar ecosystem + IT team hub + AI enablement layer
@@ -601,6 +604,7 @@
     E.connPaths.forEach((p, i) => {
       for (let r = 0; r < 2; r++) dot(E.fxL, p.getAttribute("d"), th.heading, tCode + S(0.5 + r * 2.2 + i * 0.25), S(1.4), { r: 4, reverse: (i + r) % 2 === 1 });
     });
+    beat("s1.zoom", S1 + S(4.8)); beat("s1.pillars", tPan); beat("s1.code", tCode); beat("s1.cap", tCode + S(1.0));
     t = caption(L.cap.s1, tCode + S(1.0), HOLD("ecosystem"), { key: true });
     hide(codeHere, t - S(0.3), 0.4);
     eyebrow("ecosystem", S1, t);
@@ -637,6 +641,7 @@
     const tLock = tStat + S(2.0);
     pulse(E.fxL, inc.x, inc.y, inc.w, inc.h, th.negative, tLock, 1.2, 12);
     show(lockG, tLock + S(0.2), 0.6);
+    beat("s2.band", S2); beat("s2.waves", tW); beat("s2.status", tStat); beat("s2.lock", tLock);
     t = caption(L.cap.s2b, tLock + S(1.0), HOLD("ai"), { key: true });
     dataTag("template", tStat, t);
     to(legend, { opacity: 0 }, t - S(0.5), S(0.5));
@@ -867,6 +872,7 @@
     });
     travel(tAll + S(2.4), S(2.8));
     tr = buildRow("aiEnabled", tAll + S(2.4), 1.0, true);
+    beat("s3.start", S3); beat("s3.token", tTok); beat("s3.coding", tCod); beat("s3.all", tAll); beat("s3.cap", tr + S(0.5));
     t = caption(L.cap.s3b, tr + S(0.5), HOLD("lifecycle"), { key: true });
     dataTag("illustrative", S3 + S(4.4), t);
     hide(LC, t - S(0.6), 0.6);
@@ -1091,6 +1097,7 @@
       return p;
     });
     void relPaths; void tPl;
+    beat("s4.start", S4); beat("s4.requests", tA); beat("s4.assistant", tB); beat("s4.flow", tC); beat("s4.capacity", tCap); beat("s4.cap", tCap + S(4.6));
     t = caption(L.cap.s4b, tCap + S(4.6), HOLD("investigation"), { key: true });
     dataTag("illustrative", tC, t);
     hide(IW, t - S(0.6), 0.6);
@@ -1212,6 +1219,7 @@
     hidden(ctrl, { y: 8 });
     show(ctrl, tG3 + S(2.4), 0.6);
     void gate;
+    beat("s5.start", S5); beat("s5.today", tG1); beat("s5.ai", tG2); beat("s5.redesign", tG3); beat("s5.cap", tG3 + S(3.0));
     t = caption(L.cap.s5b, tG3 + S(3.0), HOLD("governance"), { key: true });
     dataTag("illustrative", tG1, t);
     hide(GW, t - S(0.6), 0.6);
@@ -1345,6 +1353,7 @@
     });
     hide(brute, tSim + S(LEV0 + 3), 0.4);
     hide(bott, tSim + S(LEV0 + levers.length * LEVG), 0.4);
+    beat("s6.start", S6); beat("s6.sim", tSim); beat("s6.levers", tSim + S(LEV0)); beat("s6.cap", tSim + S(LEV0 + levers.length * LEVG + 0.5));
     t = caption(L.cap.s6b, tSim + S(LEV0 + levers.length * LEVG + 0.5), Math.max(HOLD("infra"), S(5)), { key: true });
     t = Math.max(t, tSim + S(DT));
     dataTag("illustrative", tSim, t);
@@ -1538,6 +1547,7 @@
     hide(reachLbl[0], tFin7 - S(0.2), 0.4);
     hide(reachLbl[1], tFin7 - S(0.2), 0.4);
     hide(arrowLbl, tFin7 - S(0.2), 0.4);
+    beat("s7.start", S7); beat("s7.bars", tB7); beat("s7.contract", tX); beat("s7.final", tFin7);
     t = caption(TD.final, tFin7 + S(0.2), HOLD("twoDims"), { key: true, size: 32, sub: TD.finalSub, y: 1002 });
     dataTag("illustrative", tB7, t);
     hide(DW, t - S(0.6), 0.6);
@@ -1594,6 +1604,7 @@
         show(gp, at + S(2.3), 0.5);
       }
     });
+    beat("s8.l1", tLv); beat("s8.l2", tLv + S(3.2)); beat("s8.l3", tLv + S(6.4)); beat("s8.cap", tLv + S(9.8));
     t = caption(L.cap.s8, tLv + S(3 * 3.2 + 0.2), HOLD("levels"), { key: true });
     hide(VW, t - S(0.6), 0.6);
     eyebrow("levels", S8, t);
@@ -1668,6 +1679,7 @@
     });
     hidden(prG, { y: 10 });
     show(prG, tM + S(mi * 0.55 + 1.0), 0.6);
+    beat("s9.start", S9); beat("s9.cards", tM); beat("s9.prime", tM + S(mi * 0.55 + 1.0)); beat("s9.cap", tM + S(mi * 0.55 + 2.0));
     t = caption(L.cap.s9, tM + S(mi * 0.55 + 2.0), HOLD("maturity"), { key: true, y: 1012 });
     dataTag("template", tM, t);
     hide(MW, t - S(0.6), 0.6);
@@ -1803,6 +1815,7 @@
     regTeam(constrained.id, cb);
     const tCons = tMorph + S(3.0);
     show(cb, tCons, 0.6);
+    beat("s10.cards", tX10); beat("s10.morph", tMorph); beat("s10.cons", tCons);
     const c10a = caption(L.cap.s10a, tCons + S(0.2), S(3.4));
     hide(cb, c10a - S(0.4), 0.4);
     t = caption(L.cap.s10b, c10a, HOLD("matrix"), { key: true });
@@ -1894,6 +1907,7 @@
       ldot.setAttribute("cx", lc.x + lr * Math.cos(a));
       ldot.setAttribute("cy", lc.y + lr * Math.sin(a));
     });
+    beat("s11.start", S11); beat("s11.traj", tJ); beat("s11.loop", tLoop);
     t = caption(L.cap.s11, tLoop + S(0.4), Math.max(HOLD("journey"), S(4.6)), { key: true });
     dataTag("illustrative", S11, t);
     hide(XW, t - S(0.6), 0.6);
@@ -1951,6 +1965,7 @@
     chip(tagG, TG.tag, cc.x, cc.y + 194, { size: 15, h: 34, italic: true, textFill: th.heading, stroke: th.heading, fill: "#fff", dash: "4 3", r: 17 });
     hidden(tagG, { y: 8 });
     show(tagG, tRing + S(0.6), 0.6);
+    beat("s12.start", S12); beat("s12.ring", tRing); beat("s12.cap", tRing + S(1.4));
     t = caption(L.cap.s12, tRing + S(1.4), HOLD("together"), { key: true });
     t = Math.max(t, tRing + S(7));
     hide(GW2, t - S(0.6), 0.6);
@@ -2004,6 +2019,7 @@
     to(y26, { opacity: 0, y: -30 }, tY + S(2.0), S(0.6), "power2.in");
     to(strike, { opacity: 0 }, tY + S(2.0), S(0.4));
     show(y27, tY + S(2.3), 0.9);
+    beat("s13.start", S13); beat("s13.reach", tV); beat("s13.year", tY); beat("s13.final", tY + S(3.6));
     t = caption(VS.final, tY + S(3.6), HOLD("vision"), { key: true, size: 30, sub: VS.finalSub, y: 1000 });
     eyebrow("vision", S13, t);
 
@@ -2026,6 +2042,7 @@
       setTeams,
       teamIds: teams.map((tm) => ({ id: tm.id, label: L.teams[tm.id], color: th.teams[tm.id] })),
       strings: L,
+      beats,
     };
   }
 

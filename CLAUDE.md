@@ -46,6 +46,8 @@ Its on-screen French text is the `MCP_EXPLAINER_CONFIG_FR` overlay at the end of
 
 The Trusted Data animation has one track per language, cue times following `web/animations/trusted-data/engine.js`: `data/narration/trusted-data-en.yaml` (Kokoro, first command) and `data/narration/trusted-data-fr.yaml` (Gradium, voice Apolline, second command).
 
+The AI Value animation has an English track only: `data/narration/ai-value-en.yaml` (Kokoro, first command with that path) → `web/animations/ai-value/narration-en.mp3`. Its cue times follow `web/animations/ai-value/engine.js` and the `holds` in its `config.js`, which are sized so each scene fits its lines.
+
 **Note:** The CI pipeline only regenerates `macro.html`, `ecosystem.html`, `dense-vs-moe.html`, `glossary.html`, `index.html` and `news.html`. All other pages (topic maps, slides, topic articles) must be regenerated locally and committed. Any change to `scripts/site_chrome.py` (nav, tokens, header) affects every page, so regenerate them all.
 
 ## Architecture

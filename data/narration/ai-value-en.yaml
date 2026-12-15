@@ -1,0 +1,86 @@
+# English voice-over for web/animations/ai-value.html.
+# Regenerate with scripts/generate_narration.py (see CLAUDE.md).
+#
+# `at` is the second on the animation timeline where the line starts. The
+# times follow the scene timings in web/animations/ai-value/engine.js and the
+# `holds` in config.js: if either changes, move the cues (the script fails
+# when two lines overlap). Pronunciation overrides use Kokoro's syntax:
+# [word](/phonemes/).
+voice: af_heart
+speed: 1.08
+lang: a   # American English
+output: web/animations/ai-value/narration-en.mp3
+duration: 339.45
+
+cues:
+  # ecosystem (0.0–22.6 s)
+  - { at: 0.8, text: "AI value. Beyond coding speed." }
+  - { at: 3.95, text: "When we talk about AI in [IT](/ˌaɪtˈi/), we picture one engineer, coding faster." }
+  - { at: 9.22, text: "Zoom out. That engineer belongs to a team, inside a whole ecosystem: delivery, infrastructure, governance, and support." }
+  - { at: 17.57, text: "Coding is only one part of the [IT](/ˌaɪtˈi/) operating model." }
+  # ai (22.6–48.9 s)
+  - { at: 23.2, text: "AI is not a tool for one activity. It is a layer running through all four pillars." }
+  - { at: 29.08, text: "It starts where we code, then reaches analysis, testing, infrastructure, investigation, governance and maintenance." }
+  - { at: 36.8, text: "Coverage is a template we will fill in together. And production agents are not enabled today." }
+  - { at: 43.0, text: "AI value must be explored across the entire [IT](/ˌaɪtˈi/) ecosystem." }
+  # lifecycle (48.9–84.8 s)
+  - { at: 50.3, text: "Let's zoom into delivery. A demand crosses eleven stages before it reaches production." }
+  - { at: 56.65, text: "In this example, it takes eighteen days today, and part of that is just waiting." }
+  - { at: 61.85, text: "Now let AI cut coding time by sixty percent, and change nothing else." }
+  - { at: 66.92, text: "Delivery is only seventeen percent faster: fifteen days." }
+  - { at: 71.42, text: "Bring AI to analysis, review, testing, security and deployment, and the same delivery takes eleven days." }
+  - { at: 79.05, text: "Improving one activity does not optimize the whole delivery path." }
+  # investigation (84.8–123.6 s)
+  - { at: 85.8, text: "Now, investigation and support." }
+  - { at: 89.8, text: "Incidents, trading questions, order investigations, data requests. Each one interrupts an engineer," }
+  - { at: 96.65, text: "who then hunts through code, logs, [KDB](/kˌeɪdˌibˈi/), monitoring and documentation." }
+  - { at: 102.0, text: "An assistant reaches them only through authorised [MCP](/ˌɛmsˌipˈi/) tools, under existing access rules." }
+  - { at: 108.5, text: "Request, context, evidence, diagnosis, then a human validates the response." }
+  - { at: 114.32, text: "Less searching, fewer context switches, less reliance on a few experts." }
+  - { at: 119.52, text: "The capacity released goes back to planned work." }
+  # governance (123.6–153.7 s)
+  - { at: 124.6, text: "Bureaucracy and governance: procurement, requests, committees, budgets, hiring." }
+  - { at: 129.85, text: "Look at the difference between the effort we spend, and the time we wait." }
+  - { at: 134.18, text: "AI prepares the documents, the requests and the evidence. The effort shrinks. But the queue is still there." }
+  - { at: 141.11, text: "Only process redesign shortens the wait, and every mandatory control stays in place." }
+  - { at: 147.08, text: "Productivity gains won't turn into faster delivery unless these bottlenecks are addressed." }
+  # infra (153.7–187.9 s)
+  - { at: 154.7, text: "Infrastructure and platform." }
+  - { at: 159.9, text: "AI-enabled teams produce more and more. Test and environment capacity stays the same." }
+  - { at: 166.4, text: "A queue builds up downstream. The bottleneck has moved, and brute force cannot test every scenario." }
+  - { at: 173.13, text: "Scalable test infrastructure. Intelligent test selection. Impact analysis. Parallel execution. On-demand environments." }
+  - { at: 182.13, text: "The whole delivery ecosystem must scale, not just the engineering teams." }
+  # twoDims (187.9–212.4 s)
+  - { at: 188.4, text: "The heart of it: two dimensions of AI value." }
+  - { at: 191.85, text: "Today, eighteen days from demand to production." }
+  - { at: 195.37, text: "With AI, eleven. Seven days saved, not the same as effort saved." }
+  - { at: 200.5, text: "And the same team reaches more clients, markets, projects and services." }
+  - { at: 205.55, text: "Produce more. Deliver faster. Same engineering capacity, expanded business reach." }
+  # levels (212.4–236.5 s)
+  - { at: 213.2, text: "Three levels. Enablement: the capabilities we provide." }
+  - { at: 217.45, text: "Transformation: how [IT](/ˌaɪtˈi/) actually works." }
+  - { at: 220.95, text: "And value: the outcomes we can measure. Tools alone don't transform workflows, and workflows alone don't guarantee value." }
+  - { at: 229.55, text: "Adoption is the enabler. Transformation is the process. Value is the outcome." }
+  # maturity (236.5–254.8 s)
+  - { at: 236.9, text: "So how do we measure progress with hard numbers?" }
+  - { at: 240.17, text: "Not one adoption percentage, but seven dimensions, from speed to cost." }
+  - { at: 245.3, text: "Values stay empty until each team brings its data. No composite score." }
+  - { at: 250.45, text: "Measure transformation, not just AI usage." }
+  # matrix (254.8–279.9 s)
+  - { at: 255.65, text: "Each team, on two axes: productivity, and delivery lead time." }
+  - { at: 260.95, text: "With illustrative data, Cash Equity transforms on both." }
+  - { at: 265.0, text: "Prime gains a lot of productivity, but delivery is still constrained by testing, infrastructure or organisation." }
+  - { at: 272.6, text: "This is not a ranking. Each team is measured against its own baseline, with one shared framework." }
+  # journey (279.9–295.1 s)
+  - { at: 280.45, text: "What matters is the trajectory, quarter after quarter, through twenty twenty-seven." }
+  - { at: 285.95, text: "We see where teams progress, and where constraints remain." }
+  - { at: 289.85, text: "Measure, find the bottlenecks, transform, and measure again." }
+  # together (295.1–312.4 s)
+  - { at: 295.65, text: "This framework is a starting point, built together with the four business areas." }
+  - { at: 300.75, text: "Collect perspectives, compare approaches, test the numbers, set baselines, agree objectives, and keep listening." }
+  - { at: 307.8, text: "A foundation for discussion, not a final assessment." }
+  # vision (312.4–339.4 s)
+  - { at: 313.05, text: "Back to the whole ecosystem, now connected end to end." }
+  - { at: 317.45, text: "Same team, wider business reach: faster delivery, greater productivity, sustainable quality, scalable value." }
+  - { at: 324.97, text: "Twenty twenty-six was about adopting AI. Twenty twenty-seven is about transforming [IT](/ˌaɪtˈi/) with it." }
+  - { at: 331.79, text: "AI is not just a productivity accelerator. It is a potential business capacity multiplier." }
