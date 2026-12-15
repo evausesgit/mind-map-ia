@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-15
+    type: update
+    title:
+      en: "G20 leaders seek common ground on AI guardrails"
+      fr: "Les dirigeants du G20 cherchent un terrain commun sur les garde-fous de l’IA"
+    description:
+      en: "At the Miami G20 summit, leaders found early agreement that frontier AI needs stronger safeguards even as they remained divided on trade and Ukraine. The discussion puts human control, cyber risk and international coordination at the center of AI governance."
+      fr: "Au sommet du G20 à Miami, les dirigeants ont dégagé un premier consensus sur la nécessité de renforcer les garde-fous autour de l’IA de pointe, malgré leurs divisions sur le commerce et l’Ukraine. Le contrôle humain, le risque cyber et la coordination internationale s’imposent au cœur de la gouvernance de l’IA."
+    link: https://apnews.com/article/g20-ai-stubb-warning-16f0bec01ed72b81d1e79657cd195fb4
+
+  - date: 2026-12-14
+    type: new-feature
+    title:
+      en: "Google launches a cross-app Gemini agent"
+      fr: "Google lance un agent Gemini inter-applications"
+    description:
+      en: "Google’s new Gemini agent can keep context in one thread and act across Gmail, Calendar, Drive, Docs, Sheets and the web. It can continue tasks in the background and is initially rolling out in four countries, sharpening the governance challenge around permissions and human approval."
+      fr: "Le nouvel agent Gemini conserve le contexte dans un fil unique et peut agir dans Gmail, Calendar, Drive, Docs, Sheets et sur le web. Capable de poursuivre des tâches en arrière-plan, il est d’abord déployé dans quatre pays et renforce les enjeux de gouvernance des permissions et de validation humaine."
+    link: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+
+  - date: 2026-12-14
+    type: update
+    title:
+      en: "Oracle says its AI build-out is funded through 2030"
+      fr: "Oracle affirme que son expansion IA est financée jusqu’en 2030"
+    description:
+      en: "Oracle reported Q2 revenue of $22.1 billion, IaaS growth of 146% and $638 billion in remaining performance obligations. Its AI infrastructure plan relies on a $20 billion capital raise and about $110 billion of customer prepayments, customer hardware and vendor financing, while quarterly free cash flow was negative $24.4 billion."
+      fr: "Oracle a publié un chiffre d’affaires trimestriel de 22,1 milliards de dollars, une croissance IaaS de 146 % et 638 milliards de dollars d’engagements restant à exécuter. Son plan d’infrastructure IA s’appuie sur une levée de 20 milliards et environ 110 milliards de prépaiements clients, matériel fourni et financement fournisseurs, alors que le free cash-flow trimestriel était négatif de 24,4 milliards."
+    link: https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx
+
+  - date: 2026-12-14
+    type: update
+    title:
+      en: "Perplexity raises at a $35 billion valuation"
+      fr: "Perplexity lève des fonds sur une valorisation de 35 milliards de dollars"
+    description:
+      en: "Perplexity says it closed a funding round at a $35 billion valuation with substantial Nvidia backing, without disclosing the round size. The company reports that enterprise now represents 48% of revenue and that 74% of more than one quadrillion tokens processed this year came from agent tasks."
+      fr: "Perplexity indique avoir bouclé un tour de financement sur une valorisation de 35 milliards de dollars avec un soutien important de Nvidia, sans préciser le montant levé. L’entreprise affirme que l’activité entreprise représente désormais 48 % de ses revenus et que 74 % de plus d’un quadrillion de tokens traités cette année proviennent de tâches agentiques."
+    link: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+
+  - date: 2026-12-08
+    type: research
+    title:
+      en: "Ai2 releases open SPECTER3 models for scientific and patent search"
+      fr: "Ai2 publie les modèles ouverts SPECTER3 pour la recherche scientifique et brevets"
+    description:
+      en: "Ai2 released four SPECTER3 embedding models from 270 million to 4 billion parameters, with models, data, code and SPECTER-Bench. They support documents up to 32,000 tokens and target evidence retrieval for scientific papers, patents and research agents."
+      fr: "Ai2 publie quatre modèles d’embeddings SPECTER3 de 270 millions à 4 milliards de paramètres, avec les modèles, les données, le code et SPECTER-Bench. Ils acceptent des documents jusqu’à 32 000 tokens et visent la recherche de preuves dans les articles scientifiques, les brevets et les agents de recherche."
+    link: https://huggingface.co/blog/allenai/specter3
+
   - date: 2026-12-14
     type: update
     title:
