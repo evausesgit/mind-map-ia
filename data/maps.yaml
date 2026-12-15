@@ -128,6 +128,14 @@ animations:
       en: "The same architecture from a Cash Equity platform client's side: a TCA question, their own data, controlled access"
       fr: "La même architecture côté client de la plateforme Cash Equity : une question TCA, ses propres données, des accès contrôlés"
     output: animations/mcp-agentic-architecture-client.html
+  - id: mcp-agentic-architecture-client-v2
+    title:
+      en: "MCP & agentic architecture: client view (v2)"
+      fr: "MCP & architecture agentique : vue client (v2)"
+    description:
+      en: "The client view with several MCP servers instead of one bus: one entry point each, tools behind it, and tables, APIs or files behind each tool"
+      fr: "La vue client avec plusieurs serveurs MCP au lieu d’un bus : un point d’entrée chacun, des outils derrière, et des tables, API ou fichiers derrière chaque outil"
+    output: animations/mcp-agentic-architecture-client-v2.html
   - id: trusted-data-agents
     title:
       en: "Trusted data for agents"
