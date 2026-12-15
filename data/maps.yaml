@@ -144,6 +144,14 @@ animations:
       en: "A copilot investigating via MCP alongside a Cash Equity Sales Trader"
       fr: "Un copilote qui enquête via MCP aux côtés d’un Sales Trader Cash Equity"
     output: animations/sales-trader-copilot.html
+  - id: ai-value
+    title:
+      en: "AI value across the IT ecosystem"
+      fr: "La valeur de l’IA dans tout l’écosystème IT"
+    description:
+      en: "Beyond coding speed: AI across delivery, infrastructure, governance and support, the two dimensions of value, and how to measure the 2027 transformation"
+      fr: "Au-delà de la vitesse de code : l’IA dans la livraison, l’infra, la gouvernance et le support, les deux dimensions de la valeur, et comment mesurer la transformation 2027"
+    output: animations/ai-value.html
 
 slides:
   - id: chatbot-to-agents
