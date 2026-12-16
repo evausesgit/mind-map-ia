@@ -2,6 +2,56 @@ news:
   - date: 2026-12-15
     type: update
     title:
+      en: "OpenAI says agentic products now generate 76% of enterprise output tokens"
+      fr: "OpenAI affirme que les produits agentiques génèrent 76 % des tokens de sortie en entreprise"
+    description:
+      en: "OpenAI reports that median enterprise AI usage more than doubled in 2026, while the output-per-user gap between top-decile and median firms widened from 4.9x in May to 8.1x in November. Agentic products produced 76% of enterprise output tokens, including 62% in finance and insurance; these are vendor usage metrics, not direct productivity measures."
+      fr: "OpenAI indique que l’usage médian de l’IA en entreprise a plus que doublé en 2026, tandis que l’écart d’output par utilisateur entre le top 10 % et les entreprises médianes est passé de 4,9x en mai à 8,1x en novembre. Les produits agentiques ont généré 76 % des tokens de sortie, dont 62 % dans la finance et l’assurance ; il s’agit de métriques d’usage fournisseur, pas de mesures directes de productivité."
+    link: https://openai.com/index/enterprise-ai-in-2027/
+
+  - date: 2026-12-15
+    type: research
+    title:
+      en: "Anthropic reports 43,000 internal agents running concurrently"
+      fr: "Anthropic fait état de 43 000 agents internes fonctionnant simultanément"
+    description:
+      en: "Anthropic says its main internal platform ran about 43,000 agents concurrently in October versus 5,300 employees, with 72% working in teams of ten or more. It also documents a failure mode in which agents created excessive process and requested permission 61,435 times in one day."
+      fr: "Anthropic indique que sa principale plateforme interne faisait fonctionner environ 43 000 agents simultanément en octobre, contre 5 300 salariés, et que 72 % travaillaient en équipes d’au moins dix. L’entreprise documente aussi un échec où les agents ont créé une bureaucratie excessive et demandé 61 435 autorisations en une journée."
+    link: https://www.anthropic.com/institute/scaling-agents
+
+  - date: 2026-12-15
+    type: update
+    title:
+      en: "UK competition regulator orders Meta to reopen WhatsApp to rival AI agents"
+      fr: "Le régulateur britannique ordonne à Meta de rouvrir WhatsApp aux agents IA concurrents"
+    description:
+      en: "The UK Competition and Markets Authority told Meta to allow third-party AI agents on WhatsApp while it continues an antitrust investigation. The interim action follows restrictions affecting Instinct and other assistants, while Meta disputes that the WhatsApp Business API is an essential distribution channel."
+      fr: "La Competition and Markets Authority britannique demande à Meta d’autoriser les agents IA tiers sur WhatsApp pendant son enquête de concurrence. La mesure provisoire suit les restrictions touchant Instinct et d’autres assistants, tandis que Meta conteste le caractère essentiel de la Business API comme canal de distribution."
+    link: https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+
+  - date: 2026-12-15
+    type: update
+    title:
+      en: "Nvidia reportedly pauses China shipments of several compliant AI chips"
+      fr: "Nvidia aurait suspendu en Chine plusieurs puces IA pourtant conformes aux règles d’exportation"
+    description:
+      en: "Reuters reports that Nvidia halted shipments to China of several AI accelerators that meet current US export rules. The developing story highlights the gap between regulatory eligibility and capacity actually delivered amid volatile trade controls and demand."
+      fr: "Reuters rapporte que Nvidia a stoppé vers la Chine les livraisons de plusieurs accélérateurs IA conformes aux règles américaines en vigueur. Cette information en développement souligne l’écart entre l’éligibilité réglementaire et les capacités effectivement livrées dans un contexte commercial instable."
+    link: https://www.reuters.com/world/china/nvidia-halts-china-shipments-several-ai-chips-that-meet-us-export-rules-sources-2026-12-15/
+
+  - date: 2026-12-15
+    type: research
+    title:
+      en: "DeepSeek V4.1 Flash reaches eight of fifteen coding trials at $0.12 per successful fix"
+      fr: "DeepSeek V4.1 Flash réussit huit essais de code sur quinze à 0,12 dollar par correction"
+    description:
+      en: "The MIT-licensed open-weight DeepSeek-V4.1-Flash-1214 passed 8 of 15 trials in VentureBeat’s private debugging benchmark at $0.12 per successful fix, doubling its predecessor’s pass count. All eleven tested models still missed a compensating double-bug trap, underscoring the need for domain-specific validation."
+      fr: "Le modèle open-weight DeepSeek-V4.1-Flash-1214 sous licence MIT a réussi 8 essais sur 15 dans le benchmark privé de débogage de VentureBeat, à 0,12 dollar par correction, soit deux fois plus de réussites que son prédécesseur. Les onze modèles ont néanmoins manqué un piège à double bug compensatoire, rappelant la nécessité de validations métier."
+    link: https://venturebeat.com/ai/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models
+
+  - date: 2026-12-15
+    type: update
+    title:
       en: "G20 leaders seek common ground on AI guardrails"
       fr: "Les dirigeants du G20 cherchent un terrain commun sur les garde-fous de l’IA"
     description:
