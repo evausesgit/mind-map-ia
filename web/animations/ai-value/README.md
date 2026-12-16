@@ -109,7 +109,7 @@ All on-screen text is in `strings.en` / `strings.fr`. French falls back to Engli
 ## Static exports
 
 - **Per frame**: press E → SVG (vector, editable in Illustrator/Figma/PowerPoint; fonts are referenced by name, so install Inter for an exact match) or PNG 1920×1080.
-- **Video**: `uv run --with playwright python scripts/render_mcp_explainer.py --page web/animations/ai-value.html` renders an MP4 frame by frame (needs ffmpeg).
+- **Video**: `uv run --with playwright python scripts/render_mcp_explainer.py --page web/animations/ai-value.html --audio web/animations/ai-value/narration-en.mp3` renders `web/animations/ai-value.mp4` frame by frame with the voice-over (needs ffmpeg). The export menu (E) offers it for download, so re-render it after any change to the animation or its narration.
 
 ## Deploying inside a corporate network
 

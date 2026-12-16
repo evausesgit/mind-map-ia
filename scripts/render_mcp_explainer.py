@@ -7,7 +7,9 @@ Usage (from repo root):
     uv run --with playwright python scripts/render_mcp_explainer.py \
         [--page web/animations/sales-trader-copilot.html] \
         [--out web/animations/mcp-agentic-architecture.mp4] [--fps 30] \
-        [--chromium /usr/bin/chromium]
+        [--chromium /usr/bin/chromium] [--audio web/animations/ai-value/narration-en.mp3]
+
+--audio muxes a voice-over track (starting at t=0) into the video.
 
 --out defaults to the page path with an .mp4 extension.
 
@@ -53,6 +55,18 @@ async def render(page_path: pathlib.Path, out: pathlib.Path, fps: int, chromium:
         await browser.close()
 
 
+def mux_audio(video: pathlib.Path, audio: pathlib.Path) -> None:
+    tmp = video.with_suffix(".silent.mp4")
+    video.replace(tmp)
+    subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp), "-i", str(audio),
+         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+         "-movflags", "+faststart", str(video)],
+        check=True,
+    )
+    tmp.unlink()
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--page", default=str(PAGE), help="animation page to render")
@@ -60,11 +74,14 @@ def main() -> None:
     ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--width", type=int, default=1920)
     ap.add_argument("--height", type=int, default=1080)
+    ap.add_argument("--audio", default=None, help="voice-over track to mux in (starts at t=0)")
     ap.add_argument("--chromium", default=None, help="path to a Chromium binary (default: Playwright's)")
     a = ap.parse_args()
     page = pathlib.Path(a.page)
     out = pathlib.Path(a.out) if a.out else page.with_suffix(".mp4")
     asyncio.run(render(page, out, a.fps, a.chromium, a.width, a.height))
+    if a.audio:
+        mux_audio(out, pathlib.Path(a.audio))
 
 
 if __name__ == "__main__":

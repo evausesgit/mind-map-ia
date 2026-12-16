@@ -118,7 +118,7 @@
   <button id="notes-btn" class="hide-sm" title="Presenter notes (N)" aria-pressed="false">
     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="2" width="10" height="12" rx="1.5"/><path d="M5.5 5.5h5M5.5 8h5M5.5 10.5h3"/></svg>
   </button>
-  <button id="export" class="hide-sm" title="Export this frame (E)" aria-haspopup="true">
+  <button id="export" class="hide-sm" title="Export: frame or video (E)" aria-haspopup="true">
     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 12v1.5h11V12"/></svg>
   </button>
   <button id="voice" aria-label="Voice-over" aria-pressed="false" title="Voice-over (V)" hidden></button>
@@ -160,6 +160,8 @@
     exportT: FR ? "Exporter cette image" : "Export this frame",
     svg: FR ? "Diagramme vectoriel (SVG)" : "Vector diagram (SVG)",
     png: FR ? "Image (PNG 1920×1080)" : "Image (PNG 1920×1080)",
+    videoT: FR ? "Animation complète" : "Full animation",
+    video: FR ? "Vidéo (MP4, voix-off en anglais)" : "Video (MP4 with voice-over)",
   };
   document.querySelector(".back").textContent = T.home;
 
@@ -390,6 +392,20 @@
       };
       exportPop.appendChild(b);
     });
+    const vt = document.createElement("div");
+    vt.className = "title";
+    vt.textContent = T.videoT;
+    exportPop.appendChild(vt);
+    const vb = document.createElement("button");
+    vb.textContent = T.video;
+    vb.onclick = () => {
+      exportPop.classList.remove("open");
+      const a = document.createElement("a");
+      a.href = "ai-value.mp4";
+      a.download = "ai-value.mp4";
+      a.click();
+    };
+    exportPop.appendChild(vb);
     $("export").onclick = () => { tl.pause(); openPop(exportPop, $("export")); };
 
     document.querySelectorAll(".langs button").forEach((b) => {
