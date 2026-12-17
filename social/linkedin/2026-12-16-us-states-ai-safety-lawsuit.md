@@ -8,7 +8,7 @@ Related news: data/news.yaml
 
 AI governance is moving from policy papers into litigation.
 
-Attorneys general in four US states have sued ten AI companies, alleging that high-risk model development creates unacceptable public-safety risks. These are contested claims, not findings of liability.
+Attorneys general in four US states have sued nine AI companies, alleging that high-risk model development creates unacceptable public-safety risks. These are contested claims, not findings of liability.
 
 Enterprise leaders should ask whether safety evaluations are independent, reproducible and strong enough for external scrutiny. Court-driven oversight could also create a fragmented US compliance landscape.
 
