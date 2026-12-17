@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-16
+    type: update
+    title:
+      en: "Google introduces Gemini Titanium for tightly governed cyber defense"
+      fr: "Google présente Gemini Titanium pour une cyberdéfense étroitement gouvernée"
+    description:
+      en: "Google says its specialist cybersecurity model found 140 previously unknown Chromium vulnerabilities and, during 48-hour external testing, helped researchers report more than 100 zero-days. Access is restricted to vetted critical-infrastructure operators, allied governments and authorized security teams through the Fairwind Beacon tier."
+      fr: "Google affirme que son modèle spécialisé en cybersécurité a découvert 140 vulnérabilités Chromium jusque-là inconnues et qu’un test externe de 48 heures a permis de signaler plus de 100 zero-days. L’accès passe par Fairwind Beacon, réservé aux opérateurs d’infrastructures critiques, gouvernements alliés et équipes de sécurité agréées."
+    link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+
+  - date: 2026-12-16
+    type: update
+    title:
+      en: "Four US states sue leading AI labs over alleged catastrophic risks"
+      fr: "Quatre États américains poursuivent les principaux laboratoires d’IA pour risques catastrophiques présumés"
+    description:
+      en: "Attorneys general in Kentucky, New Hampshire, New Mexico and Rhode Island have sued ten AI companies, including OpenAI, Anthropic, Google, Meta and xAI, alleging that high-risk model development creates public-safety harms. The contested claims will test whether courts can impose independent safety oversight beyond existing rules."
+      fr: "Les procureurs généraux du Kentucky, du New Hampshire, du Nouveau-Mexique et du Rhode Island poursuivent dix entreprises d’IA, dont OpenAI, Anthropic, Google, Meta et xAI, estimant que les modèles à haut risque menacent la sécurité publique. Ces accusations contestées testeront la capacité des tribunaux à imposer une supervision indépendante."
+    link: https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic
+
+  - date: 2026-12-16
+    type: update
+    title:
+      en: "Cohere launches North Code with enterprise-wide coding controls"
+      fr: "Cohere lance North Code avec des contrôles de programmation à l’échelle de l’entreprise"
+    description:
+      en: "Cohere has introduced North Code, an enterprise coding-agent platform designed around central policy, deployment and audit controls rather than individual developer subscriptions. The launch reflects demand for governed, private AI-assisted software engineering in regulated organizations."
+      fr: "Cohere présente North Code, une plateforme d’agents de programmation conçue autour de politiques, du déploiement et de contrôles d’audit centralisés plutôt que d’abonnements individuels. Le lancement illustre la demande pour une ingénierie logicielle assistée par IA, privée et gouvernée."
+    link: https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/
+
+  - date: 2026-12-14
+    type: new-feature
+    title:
+      en: "OpenAI launches Skydive to operate Macs by voice or text"
+      fr: "OpenAI lance Skydive pour piloter un Mac par la voix ou le texte"
+    description:
+      en: "Skydive lets ChatGPT see and operate macOS applications in real time, with OpenAI reporting roughly two minutes per OSWorld task versus eleven minutes for its earlier computer-use loop. It is rolling out to eligible Pro and Business Premium users with pauses before sensitive actions and user takeover controls."
+      fr: "Skydive permet à ChatGPT de voir et piloter des applications macOS en temps réel ; OpenAI annonce environ deux minutes par tâche OSWorld contre onze minutes auparavant. Le service arrive pour certains utilisateurs Pro et Business Premium, avec pause avant les actions sensibles et reprise en main."
+    link: https://openai.com/index/meet-skydive/
+
+  - date: 2026-12-10
+    type: research
+    title:
+      en: "Grafana releases Apache-2.0 open-weight models for observability and agent evaluation"
+      fr: "Grafana publie sous Apache 2.0 des modèles open-weight pour l’observabilité et l’évaluation des agents"
+    description:
+      en: "Grafana O11y-1 Flash, fine-tuned from Qwen3.8-27B, completed 81.3% of public observability benchmark tasks in all three attempts versus 64.1% for the base model. Grafana also released smaller Gavel-1 models that judge whether agents completed requested work, enabling private on-premises evaluation."
+      fr: "Grafana O11y-1 Flash, affiné à partir de Qwen3.8-27B, a réussi 81,3 % des tâches d’un benchmark public d’observabilité lors des trois essais, contre 64,1 % pour le modèle de base. Grafana publie aussi de petits modèles Gavel-1 qui évaluent si un agent a accompli la tâche demandée, avec exécution privée sur site."
+    link: https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/
+
   - date: 2026-12-15
     type: update
     title:
