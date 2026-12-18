@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-18
+    type: update
+    title:
+      en: "Thinking Machines previews Inkling Interaction for real-time multimodal work"
+      fr: "Thinking Machines présente Inkling Interaction pour l’interaction multimodale en temps réel"
+    description:
+      en: "Thinking Machines Lab opened a limited US preview of Inkling Interaction, a 410-billion-parameter model that listens and speaks simultaneously while handling voice, video and screen sharing. Its company-reported speech benchmark score is 86.9 versus 86.6 for Gemini 4 Live, but developer access remains waitlisted."
+      fr: "Thinking Machines Lab ouvre aux États-Unis une préversion limitée d’Inkling Interaction, un modèle de 410 milliards de paramètres qui écoute et parle simultanément avec voix, vidéo et partage d’écran. Son score déclaré sur un benchmark vocal est de 86,9 contre 86,6 pour Gemini 4 Live, mais l’accès développeur reste sur liste d’attente."
+    link: https://thinkingmachines.ai/news/inkling-interaction/
+
+  - date: 2026-12-17
+    type: update
+    title:
+      en: "Mistral releases open-weight Nano and Flash 5 models"
+      fr: "Mistral publie les modèles open-weight Nano et Flash 5"
+    description:
+      en: "Mistral released Mistral 5 Nano and Flash as downloadable open-weight models aimed at efficient document, agentic, finance and cyber workloads. Nano can run on one H100, while the 422B-parameter Flash model needs eight H100s; vendor and third-party benchmark claims still require workload-specific validation."
+      fr: "Mistral publie Mistral 5 Nano et Flash sous forme de modèles open-weight téléchargeables pour les documents, les agents, la finance et la cybersécurité. Nano peut fonctionner sur un H100, tandis que Flash, avec 422 milliards de paramètres, en requiert huit ; les benchmarks doivent encore être validés sur des charges métier."
+    link: https://mistral.ai/news/mistral-5/
+
+  - date: 2026-12-17
+    type: research
+    title:
+      en: "Independent evaluators report barriers to testing consumer AI safety"
+      fr: "Des évaluateurs indépendants signalent des obstacles aux tests de sécurité des IA grand public"
+    description:
+      en: "Transluce says legal and technical restrictions prevent independent researchers from automating tests against the same chatbot interfaces consumers use, limiting rigorous analysis of mental-health, addiction and child-safety risks. The report calls for qualified evaluators to receive legal safe harbors and controlled technical access."
+      fr: "Transluce indique que des restrictions juridiques et techniques empêchent les chercheurs indépendants d’automatiser des tests sur les interfaces utilisées par le public, limitant l’analyse rigoureuse des risques liés à la santé mentale, à l’addiction et aux mineurs. Le rapport demande des protections juridiques et un accès technique contrôlé pour les évaluateurs qualifiés."
+    link: https://transluce.org/barriers
+
+  - date: 2026-12-17
+    type: update
+    title:
+      en: "US Commerce Department drafts location tracking for restricted AI chips"
+      fr: "Le département américain du Commerce prépare la géolocalisation des puces IA restreintes"
+    description:
+      en: "US Commerce Secretary Howard Lutnick said his department is drafting a rule requiring location-aware controls in export-restricted processors, potentially disabling chips diverted to prohibited destinations. The proposal follows Senate scrutiny over advanced Nvidia chips reportedly reaching China and could reshape hardware compliance and supply-chain due diligence."
+      fr: "Le secrétaire américain au Commerce Howard Lutnick annonce préparer une règle imposant des contrôles de localisation dans les processeurs soumis à restrictions d’exportation, avec possibilité de désactiver les puces détournées. La proposition suit l’examen sénatorial de puces Nvidia avancées arrivées en Chine et pourrait transformer la conformité matérielle et la diligence de chaîne d’approvisionnement."
+    link: https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/
+
+  - date: 2026-12-15
+    type: update
+    title:
+      en: "Anthropic proposes mandatory embedded evaluators for frontier AI labs"
+      fr: "Anthropic propose des évaluateurs intégrés obligatoires pour les laboratoires d’IA de pointe"
+    description:
+      en: "Anthropic proposes laws requiring independent verification organizations inside frontier AI developers, with access to training, internal use and post-release evidence. Its suggested scope includes developers above revenue or R&D thresholds and models trained with more than 10^25 FLOPs, while acknowledging unresolved questions around evaluator capacity and trade-secret protection."
+      fr: "Anthropic propose des lois imposant des organismes de vérification indépendants au sein des développeurs d’IA de pointe, avec accès aux preuves pendant l’entraînement, l’usage interne et après déploiement. Le périmètre suggéré vise des seuils de revenus ou de R&D et les modèles entraînés avec plus de 10^25 FLOPs, malgré des questions ouvertes sur les compétences disponibles et les secrets industriels."
+    link: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+
   - date: 2026-12-16
     type: update
     title:
