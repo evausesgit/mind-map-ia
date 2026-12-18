@@ -26,8 +26,10 @@
   .hud.hidden { opacity: 0; transform: translate(-50%, 8px); pointer-events: none; }
   .hud button { background: none; border: 0; color: var(--text); cursor: pointer; width: 32px; height: 32px;
     border-radius: 8px; display: grid; place-items: center; flex: none; }
-  .hud button:hover { background: rgba(255,255,255,0.08); }
-  .hud button:focus-visible { outline: 2px solid var(--accent); }
+  .hud .dl { color: var(--text); width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center; flex: none; }
+  .hud .dl[hidden] { display: none; }
+  .hud button:hover, .hud .dl:hover { background: rgba(255,255,255,0.08); }
+  .hud button:focus-visible, .hud .dl:focus-visible { outline: 2px solid var(--accent); }
   .time { font: 500 12px 'JetBrains Mono', ui-monospace, monospace; color: var(--muted); flex: none; min-width: 86px; text-align: center; }
   .track { position: relative; flex: 1; height: 28px; cursor: pointer; touch-action: none; }
   .track .rail { position: absolute; left: 0; right: 0; top: 13px; height: 2px; background: rgba(255,255,255,0.12); border-radius: 1px; }
@@ -72,6 +74,9 @@
     <button data-lang="fr" title="Français">FR</button>
   </div>
   <button id="voice" aria-label="Voice-over" aria-pressed="false" title="Voice-over (V)"></button>
+  <a class="dl" id="download" href="mcp-agentic-architecture-client-v2-en.mp4" download aria-label="Download video (MP4)" title="Download video (MP4)">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11"/></svg>
+  </a>
   <button id="fs" aria-label="Fullscreen" title="Fullscreen (F)">
     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>
   </button>
@@ -97,6 +102,13 @@
   document.documentElement.lang = lang;
   document.querySelector(".back").textContent = lang === "fr" ? "← Accueil" : "← Home";
   document.getElementById("next").textContent = lang === "fr" ? "Concepts clés →" : "Key concepts →";
+  const dl = document.getElementById("download");
+  dl.href = `mcp-agentic-architecture-client-v2-${lang}.mp4`;
+  dl.title = lang === "fr" ? "Télécharger la vidéo (MP4, voix-off)" : "Download video (MP4 with voice-over)";
+  dl.setAttribute("aria-label", dl.title);
+  // only offer the download once the video is actually published
+  dl.hidden = true;
+  fetch(dl.href, { method: "HEAD" }).then((r) => { dl.hidden = !r.ok; }).catch(() => {});
   const cfg = lang === "fr"
     ? mergeLocale(window.MCP_EXPLAINER_CONFIG, window.MCP_EXPLAINER_CONFIG_FR)
     : window.MCP_EXPLAINER_CONFIG;
