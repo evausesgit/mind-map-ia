@@ -103,8 +103,7 @@
   document.querySelector(".back").textContent = lang === "fr" ? "← Accueil" : "← Home";
   document.getElementById("next").textContent = lang === "fr" ? "Concepts clés →" : "Key concepts →";
   const dl = document.getElementById("download");
-  dl.href = `mcp-agentic-architecture-client-v2-${lang}.mp4`;
-  dl.title = lang === "fr" ? "Télécharger la vidéo (MP4, voix-off)" : "Download video (MP4 with voice-over)";
+  dl.title = lang === "fr" ? "Télécharger la vidéo (MP4, voix-off en anglais)" : "Download video (MP4 with voice-over)";
   dl.setAttribute("aria-label", dl.title);
   // only offer the download once the video is actually published
   dl.hidden = true;
