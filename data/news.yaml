@@ -2,6 +2,36 @@ news:
   - date: 2026-12-18
     type: update
     title:
+      en: "Google launches Gemini Helium for high-volume AI workloads"
+      fr: "Google lance Gemini Helium pour les charges IA à fort volume"
+    description:
+      en: "Google released Gemini Helium through the Gemini API, AI Studio, the Gemini app and Search, targeting multi-step work and parallel subagents. Google reports over 40% fewer output tokens than Hydrogen and up to 30% lower live-coding costs; these vendor claims still need workload-specific validation."
+      fr: "Google publie Gemini Helium dans l’API Gemini, AI Studio, l’application Gemini et Search, pour les workflows multi-étapes et les sous-agents parallèles. Google annonce plus de 40 % de tokens de sortie en moins que Hydrogen et jusqu’à 30 % de baisse du coût du codage en direct ; ces mesures fournisseur restent à valider sur des cas réels."
+    link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+
+  - date: 2026-12-18
+    type: update
+    title:
+      en: "OpenAI adds full-duplex live video with GPT-Live-1.2"
+      fr: "OpenAI ajoute la vidéo temps réel full duplex avec GPT-Live-1.2"
+    description:
+      en: "OpenAI launched GPT-Live-1.2, a model that can see, listen and speak simultaneously, powering live video and screen sharing in ChatGPT on mobile. The capability expands multimodal assistance but also raises data-capture, consent, retention and indirect prompt-injection risks for enterprise use."
+      fr: "OpenAI lance GPT-Live-1.2, un modèle capable de voir, écouter et parler simultanément, qui alimente la vidéo en direct et le partage d’écran dans ChatGPT sur mobile. Cette capacité élargit l’assistance multimodale, mais accroît les risques de capture de données, consentement, rétention et injection indirecte en entreprise."
+    link: https://openai.com/index/introducing-gpt-live-1-2/
+
+  - date: 2026-12-18
+    type: update
+    title:
+      en: "Four US states sue AI labs over high-risk models"
+      fr: "Quatre États américains poursuivent les laboratoires d’IA sur les modèles à haut risque"
+    description:
+      en: "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island asked a federal court to halt high-risk AI models until independent monitoring can verify safety. The lawsuit targets US and Chinese developers including OpenAI, Anthropic, Google, Meta and DeepSeek; it is an ongoing claim, not a court-ordered pause."
+      fr: "Les procureurs généraux du Kentucky, du New Hampshire, du Nouveau-Mexique et du Rhode Island demandent à un tribunal fédéral de suspendre les modèles à haut risque jusqu’à vérification indépendante. La plainte vise notamment OpenAI, Anthropic, Google, Meta et DeepSeek ; il s’agit d’une procédure en cours, pas d’une suspension déjà ordonnée."
+    link: https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/
+
+  - date: 2026-12-18
+    type: update
+    title:
       en: "Thinking Machines previews Inkling Interaction for real-time multimodal work"
       fr: "Thinking Machines présente Inkling Interaction pour l’interaction multimodale en temps réel"
     description:
