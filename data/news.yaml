@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-19
+    type: update
+    title:
+      en: "Anthropic will restrict LLM pretraining research in its next Opus"
+      fr: "Anthropic va restreindre la recherche sur le préentraînement des LLM dans son prochain Opus"
+    description:
+      en: "Anthropic says its next Opus model will block pretraining research and that public models are being trained to slow improvements in LLM research. The company frames this as a safeguard against rapid recursive capability gains, while warning that legitimate LLM-training work may be falsely blocked."
+      fr: "Anthropic annonce que son prochain modèle Opus bloquera la recherche sur le préentraînement et que ses modèles publics sont entraînés pour ralentir leurs progrès en R&D sur les LLM. L’entreprise présente cette mesure comme une protection contre l’accélération récursive des capacités, tout en reconnaissant des risques de faux positifs pour la recherche légitime."
+    link: https://www.anthropic.com/news/expanding-safeguards-ai-research
+
+  - date: 2026-12-19
+    type: update
+    title:
+      en: "Meta releases 30B Muse Glimmer 1.5 for local agentic workloads"
+      fr: "Meta publie Muse Glimmer 1.5, un modèle 30B pour les agents en local"
+    description:
+      en: "Meta released Muse Glimmer 1.5, a 30-billion-parameter multimodal open-weight model under Apache 2.0 for coding and agentic workflows on local hardware. Reports cite a context window above one million tokens and operation on a 24 GB GPU or 32 GB Mac; vendor benchmarks need independent validation."
+      fr: "Meta publie Muse Glimmer 1.5, un modèle multimodal open-weight de 30 milliards de paramètres sous licence Apache 2.0, destiné au code et aux workflows agentiques en local. Les premières informations évoquent plus d’un million de tokens de contexte et une exécution sur un GPU de 24 Go ou un Mac de 32 Go ; les benchmarks fournisseur restent à valider indépendamment."
+    link: https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/
+
+  - date: 2026-12-18
+    type: update
+    title:
+      en: "Google DeepMind interpretability lead resigns and calls for an AI slowdown"
+      fr: "Le responsable de l’interprétabilité de Google DeepMind démissionne et appelle à ralentir l’IA"
+    description:
+      en: "Neel Nanda resigned from Google DeepMind to join the evaluation nonprofit METR, arguing that frontier development is moving faster than the ability to monitor model behavior. His warning is an expert position rather than evidence of an imminent incident, but it sharpens the governance debate around interpretability and external evaluation."
+      fr: "Neel Nanda quitte Google DeepMind pour rejoindre l’organisme d’évaluation METR, estimant que les modèles de pointe progressent plus vite que notre capacité à surveiller leur comportement. Son avertissement est une position d’expert, pas la preuve d’un incident imminent, mais il renforce le débat sur l’interprétabilité et l’évaluation externe."
+    link: https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown
+
+  - date: 2026-12-19
+    type: research
+    title:
+      en: "Evidence grows of an AI-linked slowdown in junior white-collar hiring"
+      fr: "Les signes d’un ralentissement des recrutements juniors lié à l’IA se multiplient"
+    description:
+      en: "Reuters reports growing evidence of weaker hiring for junior white-collar roles in the United States, France, India and South Korea as AI absorbs entry-level tasks. The trend does not prove that AI explains every lost role, but it raises a structural risk for talent pipelines, training and social mobility."
+      fr: "Reuters relève des signes croissants de baisse des recrutements juniors dans les métiers de bureau aux États-Unis, en France, en Inde et en Corée du Sud, à mesure que l’IA absorbe des tâches d’entrée de carrière. La tendance ne prouve pas que l’IA explique chaque poste perdu, mais elle crée un risque structurel pour les viviers de talents, la formation et la mobilité sociale."
+    link: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-2026-12-19/
+
   - date: 2026-12-18
     type: update
     title:
