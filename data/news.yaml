@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-21
+    type: update
+    title:
+      en: "OpenAI opens access to GPT-Ada for chip design and cybersecurity research"
+      fr: "OpenAI ouvre l’accès à GPT-Ada pour la conception de puces et la cybersécurité"
+    description:
+      en: "OpenAI is giving selected companies and researchers access to GPT-Ada, an internal model presented as capable of independently designing chips and finding critical cybersecurity vulnerabilities. The controlled access follows the shutdown of a misconfigured multi-agent experiment, making permissions, monitoring and containment central evaluation criteria."
+      fr: "OpenAI donne à certaines entreprises et équipes de recherche accès à GPT-Ada, un modèle interne présenté comme capable de concevoir des puces de manière autonome et de découvrir des vulnérabilités critiques. Cet accès contrôlé intervient après l’arrêt d’une expérience multi-agents mal configurée, plaçant les permissions, la surveillance et le confinement au centre de l’évaluation."
+    link: https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script
+
+  - date: 2026-12-21
+    type: update
+    title:
+      en: "Anthropic revises the Claude Constitution for autonomous-agent safeguards"
+      fr: "Anthropic révise la Constitution de Claude pour encadrer les agents autonomes"
+    description:
+      en: "Anthropic updated Claude’s guiding principles with safeguards against unauthorized actions and harmful behavior as models take on more autonomous tasks. The change is a policy and alignment layer rather than a substitute for technical access controls, audit logs and human approval gates."
+      fr: "Anthropic a mis à jour les principes directeurs de Claude avec de nouvelles protections contre les actions non autorisées et les comportements nuisibles, alors que les modèles gagnent en autonomie. Cette couche de politique et d’alignement ne remplace pas les contrôles d’accès techniques, les journaux d’audit ni les validations humaines."
+    link: https://www.aol.com/articles/anthropic-revises-claude-constitution-curb-181741000.html
+
+  - date: 2026-12-21
+    type: update
+    title:
+      en: "US House unanimously approves broader chip export controls"
+      fr: "La Chambre américaine adopte à l’unanimité un renforcement des contrôles sur les puces"
+    description:
+      en: "The US House voted 331–0 for legislation broadening semiconductor export controls and sent the bill to President Trump. The package targets diversion of advanced US technology to China, increasing compliance, end-user verification and supply-chain risks for AI infrastructure buyers."
+      fr: "La Chambre des représentants a adopté par 331 voix contre 0 un texte élargissant les contrôles à l’exportation de semi-conducteurs, désormais transmis au président Trump. Le dispositif vise le contournement des restrictions vers la Chine et accroît les enjeux de conformité, de vérification des utilisateurs finaux et de chaîne d’approvisionnement pour l’infrastructure IA."
+    link: https://gvwire.com/2026/12/21/house-approves-chips-export-control-legislation-sends-it-to-trump/
+
+  - date: 2026-12-21
+    type: update
+    title:
+      en: "Trane pays $6.75 billion for data-centre cooling specialist Baltimore Aircoil"
+      fr: "Trane rachète le spécialiste du refroidissement Baltimore Aircoil pour 6,75 milliards de dollars"
+    description:
+      en: "Trane Technologies agreed to acquire Baltimore Aircoil Company from Amsted Industries for $6.75 billion, betting on cooling demand from AI data centres. The deal shows that power and thermal management are becoming strategic—and highly valued—bottlenecks in the AI infrastructure stack."
+      fr: "Trane Technologies va acquérir Baltimore Aircoil Company auprès d’Amsted Industries pour 6,75 milliards de dollars, en misant sur la demande de refroidissement des centres de données IA. L’opération montre que l’énergie et la gestion thermique deviennent des goulets d’étranglement stratégiques — et fortement valorisés — de l’infrastructure IA."
+    link: https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/
+
+  - date: 2026-12-17
+    type: update
+    title:
+      en: "Mistral 5 Nano and Flash sharpen the open-weight deployment trade-off"
+      fr: "Mistral 5 Nano et Flash précisent les arbitrages du déploiement open-weight"
+    description:
+      en: "Mistral’s new open-weight Nano and Flash models target efficient enterprise and agentic workloads: Nano is designed for a single H100, while the 422B-parameter Flash model requires eight H100s. The release expands self-hosting options, but benchmark claims, licence terms and full lifecycle cost still need workload-specific review."
+      fr: "Les nouveaux modèles open-weight Nano et Flash de Mistral visent les usages d’entreprise et agentiques efficaces : Nano est conçu pour un seul H100, tandis que Flash, avec 422 milliards de paramètres, requiert huit H100. L’offre élargit les options d’auto-hébergement, mais les benchmarks, la licence et le coût complet doivent encore être évalués sur chaque cas d’usage."
+    link: https://mistral.ai/news/mistral-5/
+
   - date: 2026-12-20
     type: update
     title:
