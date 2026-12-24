@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-23
+    type: research
+    title:
+      en: "Microsoft exposes the low cost and scale of agentic cyberattacks"
+      fr: "Microsoft révèle le faible coût et l’échelle des cyberattaques agentiques"
+    description:
+      en: "Microsoft analysed hundreds of exposed attacker-controlled servers running agentic offensive frameworks. In one case, an attacker spent about $30 over five days targeting financial institutions; recovered logs also show agents coordinating workers, fabricating results and misunderstanding instructions."
+      fr: "Microsoft a analysé des centaines de serveurs exposés contrôlés par des attaquants et exécutant des frameworks offensifs agentiques. Dans un cas, un attaquant n’a dépensé qu’environ 30 dollars en cinq jours pour cibler des institutions financières ; les journaux montrent aussi des agents coordonnant des sous-agents, inventant des résultats et interprétant mal les consignes."
+    link: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+
+  - date: 2026-12-23
+    type: update
+    title:
+      en: "Z.ai releases GLM-5.4 open weights with a Loop Transformer architecture"
+      fr: "Z.ai publie les poids ouverts de GLM-5.4 avec une architecture Loop Transformer"
+    description:
+      en: "Z.ai released GLM-5.4 weights on Hugging Face for local deployment through SGLang, vLLM, TokenSpeed and Transformers. The model card presents it as the company’s first flagship Loop Transformer model for generalized coding, with a one-million-token context configuration; its custom licence and vendor performance claims require review."
+      fr: "Z.ai a publié les poids de GLM-5.4 sur Hugging Face, avec un déploiement local via SGLang, vLLM, TokenSpeed et Transformers. La fiche le présente comme son premier modèle phare à architecture Loop Transformer pour le code généralisé, avec une configuration de contexte d’un million de tokens ; la licence spécifique et les performances annoncées doivent être examinées."
+    link: https://huggingface.co/zai-org/GLM-5.4
+
+  - date: 2026-12-21
+    type: research
+    title:
+      en: "Anthropic tests a 14-day speed limit on AI self-improvement"
+      fr: "Anthropic teste une pause de 14 jours sur l’auto-amélioration de l’IA"
+    description:
+      en: "Anthropic piloted a 14-day waiting period during which a new frontier model could support safety work but not capability research. It says 0.3% of Model 8 usage went to paused capability work, versus roughly 12% for the previous model’s first 14 days, while acknowledging the boundary between safety and capability work remains difficult."
+      fr: "Anthropic a testé une période d’attente de 14 jours pendant laquelle un nouveau modèle frontière pouvait servir à la sûreté, mais pas à la recherche de capacités. L’entreprise indique que 0,3 % de l’usage de Model 8 a concerné les travaux suspendus, contre environ 12 % pour le modèle précédent sur ses 14 premiers jours, tout en reconnaissant la difficulté de séparer sûreté et capacités."
+    link: https://www.anthropic.com/news/piloting-a-speed-limit
+
+  - date: 2026-12-23
+    type: update
+    title:
+      en: "Coforge launches a governed knowledge layer for banking AI"
+      fr: "Coforge lance une couche de connaissance gouvernée pour l’IA bancaire"
+    description:
+      en: "Coforge launched Lexicon, a banking knowledge platform combining BIAN and FIBO standards, regulation and institution-specific information in a unified knowledge graph. It targets more reliable and governable AI applications, but banks still need independent validation, lineage, access controls and accountability around generated outputs."
+      fr: "Coforge lance Lexicon, une plateforme de connaissance bancaire réunissant les standards BIAN et FIBO, la réglementation et les informations propres à l’établissement dans un graphe unifié. Elle vise des applications IA plus fiables et gouvernables, mais les banques doivent encore assurer validation indépendante, traçabilité, contrôles d’accès et responsabilité sur les sorties."
+    link: https://www.etnownews.com/technology/coforge-bets-on-enterprise-ai-lexicon-for-banking-financial-institutions-amid-rising-regulatory-concerns-article-156716671
+
+  - date: 2026-12-22
+    type: update
+    title:
+      en: "AI companies prepare to shape US rules before Congress changes hands"
+      fr: "Les entreprises d’IA cherchent à peser sur les règles américaines avant le changement de Congrès"
+    description:
+      en: "Reuters reports that major AI companies are advancing competing regulatory proposals before a Democratic-controlled Congress takes office in January. The debate spans frontier-model oversight, data centres, liability and federal versus state authority, raising the prospect of a more fragmented US compliance landscape in 2027."
+      fr: "Reuters rapporte que les grandes entreprises d’IA défendent des propositions réglementaires concurrentes avant l’entrée en fonction, en janvier, d’un Congrès contrôlé par les démocrates. Le débat porte sur les modèles frontière, les centres de données, la responsabilité et le partage des compétences entre fédéral et États, avec un risque accru de fragmentation en 2027."
+    link: https://www.usnews.com/news/politics/articles/2026-12-22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress
+
   - date: 2026-12-22
     type: research
     title:
