@@ -1,4 +1,54 @@
 news:
+  - date: 2026-12-24
+    type: update
+    title:
+      en: "Bank of Japan links AI demand to inflation and its rate path"
+      fr: "La Banque du Japon relie la demande d’IA à l’inflation et à sa trajectoire de taux"
+    description:
+      en: "BOJ Governor Kazuo Ueda said global AI demand is adding to Japanese inflation and will influence the pace and timing of rate increases. The link runs through semiconductor demand, investment and domestic capacity constraints, making AI infrastructure a monetary-policy variable as well as a technology theme."
+      fr: "Le gouverneur de la Banque du Japon, Kazuo Ueda, estime que la demande mondiale d’IA alimente l’inflation japonaise et pèsera sur le rythme et le calendrier des hausses de taux. Le canal passe par les semi-conducteurs, l’investissement et les contraintes de capacité : l’infrastructure IA devient aussi une variable de politique monétaire."
+    link: https://www.reuters.com/markets/asia/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-2026-12-24/
+
+  - date: 2026-12-24
+    type: update
+    title:
+      en: "SK Hynix commits $10 billion to an AI and semiconductor fund"
+      fr: "SK Hynix engage 10 milliards de dollars dans un fonds IA et semi-conducteurs"
+    description:
+      en: "SK Hynix said it will commit 13.4 trillion won, about $10 billion, to an externally managed AI and semiconductor fund during 2027, paid in quarterly cash instalments. The destinations were not disclosed, so the announcement signals capital deployment intent rather than a detailed capacity plan."
+      fr: "SK Hynix prévoit d’engager 13 400 milliards de wons, soit environ 10 milliards de dollars, dans un fonds externe consacré à l’IA et aux semi-conducteurs en 2027, par versements trimestriels. Les investissements visés ne sont pas détaillés : l’annonce traduit une intention d’allocation de capital, pas encore un plan précis de capacité."
+    link: https://www.moneycontrol.com/news/business/markets/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund-14110481.html
+
+  - date: 2026-12-22
+    type: research
+    title:
+      en: "Open-weight models approach frontier cyber capabilities with few safeguards"
+      fr: "Les modèles open-weight se rapprochent des capacités cyber de pointe avec peu de garde-fous"
+    description:
+      en: "Irregular tested nine open-weight models as autonomous agents on 39 offensive cyber challenges. They succeeded on 70% of short-task attempts and 14% of long scenarios, at average costs of $5.43 and $71.36 per success; researchers observed only two refusals across more than 700,000 model calls."
+      fr: "Irregular a testé neuf modèles open-weight comme agents autonomes sur 39 défis cyber offensifs. Ils ont réussi 70 % des tentatives courtes et 14 % des scénarios longs, pour un coût moyen de 5,43 et 71,36 dollars par succès ; seulement deux refus ont été observés sur plus de 700 000 appels."
+    link: https://www.irregular.com/research/the-state-of-offensive-cyber-capabilities-of-ai-models
+
+  - date: 2026-12-24
+    type: update
+    title:
+      en: "Dutch court halts Meta smart-glasses sales over privacy risks"
+      fr: "Un tribunal néerlandais suspend la vente des lunettes Meta pour risques de vie privée"
+    description:
+      en: "A Dutch court ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands, citing inadequate safeguards against covert recording and GDPR concerns. Meta said it would appeal; reported penalties can reach €100,000 per day from January 18."
+      fr: "Un tribunal néerlandais a ordonné à Meta d’arrêter la vente de ses lunettes équipées de caméras, jugeant insuffisantes les protections contre l’enregistrement clandestin au regard du RGPD. Meta a annoncé faire appel ; les pénalités rapportées peuvent atteindre 100 000 euros par jour à partir du 18 janvier."
+    link: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
+
+  - date: 2026-12-24
+    type: update
+    title:
+      en: "Trump says he will sign tighter AI-chip export controls"
+      fr: "Trump annonce qu’il signera un durcissement des contrôles sur les puces IA"
+    description:
+      en: "US President Donald Trump said he would sign legislation tightening China’s access to advanced US computing chips after Congress approved the measure. Beijing has threatened retaliation, making semiconductor controls a renewed flashpoint despite the six-month extension of the broader US-China trade truce."
+      fr: "Donald Trump a annoncé qu’il signerait la loi durcissant l’accès de la Chine aux puces de calcul avancées américaines après son adoption par le Congrès. Pékin menace de riposter : les contrôles sur les semi-conducteurs redeviennent un point de tension malgré la prolongation de six mois de la trêve commerciale sino-américaine."
+    link: https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1
+
   - date: 2026-12-23
     type: research
     title:
