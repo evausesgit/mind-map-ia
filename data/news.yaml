@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-22
+    type: update
+    title:
+      en: "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra"
+      fr: "OpenAI renforce ChatGPT for Financial Services avec GPT-6.3 Astra"
+    description:
+      en: "OpenAI added a dedicated financial search index, company screeners, LSEG consensus estimates and Grata private-company data to ChatGPT for Financial Services. On 56 internal investment-banking tasks, it reports GPT-6.3 Astra averaging 50.9%, versus 46.8% for Claude Fable 5.2, at about 70% lower cost per task; these vendor-run results need independent validation."
+      fr: "OpenAI ajoute à ChatGPT for Financial Services un index de recherche financière, des screeners d’entreprises, les consensus LSEG et les données de sociétés privées de Grata. Sur 56 tâches internes de banque d’investissement, l’entreprise annonce 50,9 % en moyenne pour GPT-6.3 Astra, contre 46,8 % pour Claude Fable 5.2, avec un coût par tâche inférieur d’environ 70 % ; ces résultats éditeur restent à valider indépendamment."
+    link: https://openai.com/index/chatgpt-financial-services-updates/
+
+  - date: 2026-12-21
+    type: update
+    title:
+      en: "OpenAI releases GPT-6.2 Cyber for high-end vulnerability research"
+      fr: "OpenAI lance GPT-6.2 Cyber pour la recherche avancée de vulnérabilités"
+    description:
+      en: "OpenAI says GPT-6.2 Cyber can find exploit chains, patch associated bugs and test the robustness of its fixes, with restricted access through its Daybreak programme. It reports 82.7% arbitrary-code-execution success on ExploitBench Plus, versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, underscoring both defensive value and dual-use risk."
+      fr: "OpenAI présente GPT-6.2 Cyber comme capable de trouver des chaînes d’exploitation, corriger les failles associées et tester la robustesse de ses correctifs, avec un accès restreint via le programme Daybreak. L’entreprise annonce 82,7 % de réussite en exécution de code arbitraire sur ExploitBench Plus, contre 63,5 % pour Gemini Titanium et 36,5 % pour Mythos 5.2, ce qui souligne à la fois la valeur défensive et le risque dual."
+    link: https://openai.com/index/introducing-gpt-6-2-cyber/
+
+  - date: 2026-12-21
+    type: update
+    title:
+      en: "Anthropic launches Claude Opus 5.6 and Sonnet 5.6"
+      fr: "Anthropic lance Claude Opus 5.6 et Sonnet 5.6"
+    description:
+      en: "Anthropic released Opus 5.6 and Sonnet 5.6 for coding, analysis and visual work at unchanged per-token prices; Sonnet 5.6 becomes the Free-plan default. Anthropic says Opus scored 57.6% on FrontierCode 2.0 and delayed its general release to strengthen safeguards in biology, cyber, cryptography and a narrow slice of AI research."
+      fr: "Anthropic lance Opus 5.6 et Sonnet 5.6 pour le code, l’analyse et les usages visuels, sans changement de prix par token ; Sonnet 5.6 devient le modèle par défaut de l’offre gratuite. Anthropic annonce 57,6 % pour Opus sur FrontierCode 2.0 et indique avoir retardé sa diffusion générale pour renforcer les garde-fous en biologie, cyber, cryptographie et sur une partie ciblée de la recherche IA."
+    link: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+  - date: 2026-12-21
+    type: research
+    title:
+      en: "Liquid AI speeds open LFM3 models by up to 4.5x on edge devices"
+      fr: "Liquid AI accélère jusqu’à 4,5 fois les modèles ouverts LFM3 sur appareils edge"
+    description:
+      en: "Liquid AI released 338.8M-parameter DFlash2 draft models for speculative decoding with 4-bit LFM3-1.7B and LFM3-VL-2B. Its own tests report 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 tokens per second on a Galaxy S26 Ultra (4.5x), while preserving the target model’s output distribution."
+      fr: "Liquid AI publie des modèles draft DFlash2 de 338,8 millions de paramètres pour le décodage spéculatif avec LFM3-1.7B et LFM3-VL-2B en 4 bits. Ses tests annoncent 1 353 tokens par seconde sur Apple M5 Max (3,4 fois plus vite) et 178 sur Galaxy S26 Ultra (4,5 fois), tout en préservant la distribution de sortie du modèle cible."
+    link: https://huggingface.co/blog/LiquidAI/lfm3-dflash2
+
   - date: 2026-12-24
     type: update
     title:
