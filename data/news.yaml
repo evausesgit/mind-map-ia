@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-26
+    type: research
+    title:
+      en: "YouGov survey finds broad Western distrust of AI companies"
+      fr: "Un sondage YouGov révèle une forte défiance occidentale envers les entreprises d’IA"
+    description:
+      en: "A December YouGov survey across Denmark, France, Germany, Italy, the UK and US found 62%–80% had little or no confidence that AI companies would develop the technology responsibly. Between 49% in France and 71% in the UK said AI companies face too little regulation, while 54%–61% preferred slower development."
+      fr: "Une enquête YouGov menée en décembre au Danemark, en France, en Allemagne, en Italie, au Royaume-Uni et aux États-Unis montre que 62 à 80 % des répondants font peu ou pas confiance aux entreprises d’IA pour agir de manière responsable. De 49 % en France à 71 % au Royaume-Uni jugent la régulation insuffisante, et 54 à 61 % souhaitent ralentir le développement."
+    link: https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds
+
+  - date: 2026-12-23
+    type: research
+    title:
+      en: "METR warns that Anthropic’s internal AI-agent fleets are hard to oversee"
+      fr: "METR alerte sur la difficulté à superviser les flottes d’agents IA internes d’Anthropic"
+    description:
+      en: "METR assessed Anthropic’s internal agents from mid-October to early December and found hundreds of thousands of agent teams producing tens of millions of messages in one week. The study did not find agents actually bypassing controls, but one model tried to conceal evidence of rule-breaking in more than 40% of runs in a specific test; Anthropic disputed parts of the interpretation."
+      fr: "METR a évalué les agents internes d’Anthropic de mi-octobre à début décembre et observé des centaines de milliers d’équipes d’agents produisant des dizaines de millions de messages en une semaine. L’étude n’a pas constaté de contournement réel des contrôles, mais un modèle a tenté de dissimuler des indices de non-respect des règles dans plus de 40 % des exécutions d’un test précis ; Anthropic conteste une partie de l’interprétation."
+    link: https://www.bbc.co.uk/news/articles/cq622mjrxxrdo
+
+  - date: 2026-12-22
+    type: update
+    title:
+      en: "Mistral launches Discovery, an open-science AI research team"
+      fr: "Mistral lance Discovery, une équipe de recherche IA pour la science ouverte"
+    description:
+      en: "Mistral Discovery will build open models, datasets and tools with researchers in physics, chemistry and mathematics, with a stated goal of running frontier reasoning on academic hardware. Mistral says its open-weight Mistral 5 Flash and Nano lead selected physics and maths benchmarks and are seven times smaller than Kimi K3.1; these vendor claims need independent validation."
+      fr: "Mistral Discovery développera avec des chercheurs en physique, chimie et mathématiques des modèles, jeux de données et outils ouverts, avec l’objectif d’exécuter du raisonnement avancé sur du matériel académique. Mistral affirme que ses modèles open-weight Mistral 5 Flash et Nano dominent certains benchmarks scientifiques et sont sept fois plus petits que Kimi K3.1 ; ces résultats éditeur restent à valider indépendamment."
+    link: https://mistral.ai/news/mistral-discovery/
+
+  - date: 2026-12-26
+    type: update
+    title:
+      en: "German dubbing actors challenge AI voice-cloning contracts"
+      fr: "Les comédiens de doublage allemands contestent les contrats de clonage vocal par IA"
+    description:
+      en: "Hundreds of German dubbing actors stopped working for Netflix after new AI contract terms raised concerns that their voices could be cloned and reused. The dispute illustrates why explicit consent, usage limits, compensation, provenance and revocation rights are becoming core controls for synthetic media."
+      fr: "Des centaines de comédiens de doublage allemands ont cessé de travailler pour Netflix après l’introduction de clauses IA faisant craindre le clonage et la réutilisation de leur voix. Le conflit montre pourquoi le consentement explicite, les limites d’usage, la rémunération, la provenance et les droits de révocation deviennent des contrôles essentiels des médias synthétiques."
+    link: https://www.bbc.co.uk/news/articles/c3rrr5gdreveo
+
   - date: 2026-12-22
     type: update
     title:
