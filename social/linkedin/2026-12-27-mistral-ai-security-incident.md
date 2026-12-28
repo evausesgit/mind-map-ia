@@ -1,0 +1,21 @@
+# LinkedIn post — Mistral AI discloses a security incident with possible data theft
+
+Date: 2026-12-27
+Source: https://news.google.com/rss/articles/CBMizAJBVV95cUxQNEoyN09VRVZEMW5KM21YUjVIT0F1V3lnOEhJbHgyb191NFV2cTRZUEpaM0hGQXJZSGpfRnBQQTllSlB0d2RpUVlUNXVHRzlvbFZsWVdxa1lhM0pjWFI1MWw2X29vZ01XWEhmMGp2Ny0tV2VpdE85WEQ5MVROcE1ad2l0OGpJTUt5TmRrWncwOFRhQ0tyT193R0l1U29mU0phT2dBdGhuN3pmdnVJUE9vTnIycGhZdTBQQUk3MDNGZU9iMC1sV1pPRGxETHJYTEVvZWxHUTM4RzlidG1WUHVJRDk5Z2tCQVp0T1JJaU1sUTM4QUJLcllSU0VjSFlSNUx1N3hLODJfYk84Tm54TUFwSzFoenU4cGU4SDJUWVgxUjBWMmQzTWlGUGl2V0hqZ2NJbkp2YWFVeWw4NHhwWjdkMFhoVUdzSWxpdFMyVw?oc=5
+Related news: data/news.yaml
+
+---
+
+A security incident at an AI supplier is not only a cyber story. It is an enterprise architecture and governance test.
+
+Mistral AI says data may have been exfiltrated and the investigation is still developing. Enterprise customers should use the event to verify:
+
+- identity and privileged-access controls;
+- contractual notification and evidence requirements;
+- data residency, retention and incident-response dependencies.
+
+The strategic lesson is straightforward: model capability cannot be separated from operational resilience and third-party risk. AI leaders need the same disciplined supplier controls they expect for other critical infrastructure.
+
+#ArtificialIntelligence #AILeadership #EnterpriseAI #CyberSecurity #RiskManagement #AIGovernance
+
+Source: https://news.google.com/rss/articles/CBMizAJBVV95cUxQNEoyN09VRVZEMW5KM21YUjVIT0F1V3lnOEhJbHgyb191NFV2cTRZUEpaM0hGQXJZSGpfRnBQQTllSlB0d2RpUVlUNXVHRzlvbFZsWVdxa1lhM0pjWFI1MWw2X29vZ01XWEhmMGp2Ny0tV2VpdE85WEQ5MVROcE1ad2l0OGpJTUt5TmRrWncwOFRhQ0tyT193R0l1U29mU0phT2dBdGhuN3pmdnVJUE9vTnIycGhZdTBQQUk3MDNGZU9iMC1sV1pPRGxETHJYTEVvZWxHUTM4RzlidG1WUHVJRDk5Z2tCQVp0T1JJaU1sUTM4QUJLcllSU0VjSFlSNUx1N3hLODJfYk84Tm54TUFwSzFoenU4cGU4SDJUWVgxUjBWMmQzTWlGUGl2V0hqZ2NJbkp2YWFVeWw4NHhwWjdkMFhoVUdzSWxpdFMyVw?oc=5

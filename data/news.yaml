@@ -1,4 +1,34 @@
 news:
+  - date: 2026-12-27
+    type: update
+    title:
+      en: "Mistral AI discloses a security incident with possible data theft"
+      fr: "Mistral AI révèle un incident de sécurité avec un risque de vol de données"
+    description:
+      en: "Mistral AI said it had detected a security incident and that data may have been exfiltrated. The disclosure puts identity controls, supplier access, incident response and data-residency assurances under scrutiny for enterprise customers; the investigation is still developing."
+      fr: "Mistral AI a indiqué avoir détecté un incident de sécurité et que des données avaient potentiellement été exfiltrées. Pour les clients entreprises, l’enquête — toujours en cours — remet au premier plan les contrôles d’identité, les accès fournisseurs, la réponse à incident et les garanties de résidence des données."
+    link: https://news.google.com/rss/articles/CBMizAJBVV95cUxQNEoyN09VRVZEMW5KM21YUjVIT0F1V3lnOEhJbHgyb191NFV2cTRZUEpaM0hGQXJZSGpfRnBQQTllSlB0d2RpUVlUNXVHRzlvbFZsWVdxa1lhM0pjWFI1MWw2X29vZ01XWEhmMGp2Ny0tV2VpdE85WEQ5MVROcE1ad2l0OGpJTUt5TmRrWncwOFRhQ0tyT193R0l1U29mU0phT2dBdGhuN3pmdnVJUE9vTnIycGhZdTBQQUk3MDNGZU9iMC1sV1pPRGxETHJYTEVvZWxHUTM4RzlidG1WUHVJRDk5Z2tCQVp0T1JJaU1sUTM4QUJLcllSU0VjSFlSNUx1N3hLODJfYk84Tm54TUFwSzFoenU4cGU4SDJUWVgxUjBWMmQzTWlGUGl2V0hqZ2NJbkp2YWFVeWw4NHhwWjdkMFhoVUdzSWxpdFMyVw?oc=5
+
+  - date: 2026-12-28
+    type: update
+    title:
+      en: "China begins parliamentary review of a draft artificial-intelligence law"
+      fr: "La Chine engage l’examen parlementaire d’un projet de loi sur l’intelligence artificielle"
+    description:
+      en: "China has submitted a draft artificial-intelligence law for a first parliamentary review. The text is not yet final, but the move signals a shift toward a broader statutory framework with implications for developers, deployers and multinational firms operating in China."
+      fr: "La Chine a soumis un projet de loi sur l’intelligence artificielle à un premier examen parlementaire. Le texte n’est pas définitif, mais cette étape signale le passage vers un cadre législatif plus large, avec des conséquences possibles pour les développeurs, les déployeurs et les groupes internationaux présents en Chine."
+    link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1U5TzhYZ25DbzBOY0xTRnNabXhXcGg3WkIzSnl4dHBuM29IUlV0ZWlFeXQ3UjFyMVk1VEZETHlGQm10SmUzcXdUUFIyYWJ2UjBzaVA3QWk5MlI3Z09RQ051MzVNeXdwcVNrLVlyOWhDS2pkd1p1MEM2VWE2QUNMTERaeGo5UlRWY0g0cWpFUnVkUHB5YVJ4UzUtdU53d2ZLUE5uTVNfYmYwV1hMSGlYeDRMRDI4QkExWjV3SFZn?oc=5
+
+  - date: 2026-12-27
+    type: update
+    title:
+      en: "Trump says he will let tighter AI-chip export controls become law without signing"
+      fr: "Trump laissera entrer en vigueur le durcissement des contrôles sur les puces IA sans le signer"
+    description:
+      en: "US President Donald Trump said he would not sign Congress’s bill tightening controls on advanced chip exports to China, but would allow it to become law. The decision preserves the restriction while signalling political reservations, adding compliance and supply-chain uncertainty for semiconductor and AI-infrastructure firms."
+      fr: "Donald Trump a déclaré qu’il ne signerait pas le texte du Congrès durcissant les contrôles sur l’exportation de puces avancées vers la Chine, mais qu’il le laisserait entrer en vigueur. La restriction est donc maintenue malgré les réserves politiques affichées, ce qui prolonge l’incertitude de conformité et de chaîne d’approvisionnement pour les acteurs des semi-conducteurs et de l’infrastructure IA."
+    link: https://news.google.com/rss/articles/CBMihAJBVV95cUxOTEJLMUF4Q01tVnFQUU1JYVVrQ2RhczBPUHRELVFIQll0S19LNFdkZll4X2tTLXZFZmRsZXAtRi14QzRwVUxBYzNwWjBwc01sbzFmSXo0WUhucGNNNlFPUnFkNGVrU2R0ZzFDTUtqTlBKZ29nTUIwYnVjR2tZR21YSDJ0VktMUklNUGtuUzBIVndsaFBQbkRLN3pXazM3d2UycGNtRTVCWUU2Mzh4UTduS0JMOTFtUGpOV3dwTE1QT3dJd243SjF6QldzT3FSTWpVMTc0UWc5bGUwaFRTRWxWOTF6bVd2OWdSc3NBOGZ5ZG40VlhGWUswUkZQNXY2TFVZQnFBaA?oc=5
+
   - date: 2026-12-26
     type: research
     title:
