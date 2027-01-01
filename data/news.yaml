@@ -1,4 +1,44 @@
 news:
+  - date: 2027-01-01
+    type: update
+    title:
+      en: "New York’s RAISE Act takes effect"
+      fr: "Le RAISE Act entre en vigueur à New York"
+    description:
+      en: "Covered frontier AI developers operating in New York must register and report critical safety incidents within 72 hours. The rules also call for safety frameworks and transparency reports."
+      fr: "Les développeurs de modèles de pointe visés qui opèrent à New York doivent s’enregistrer et notifier les incidents critiques sous 72 heures. Le texte prévoit aussi des cadres de sûreté et des rapports de transparence."
+    link: https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101
+
+  - date: 2026-12-31
+    type: update
+    title:
+      en: "River publishes the weights of River-1-Base"
+      fr: "River publie les poids de River-1-Base"
+    description:
+      en: "River reports 2.66 trillion total parameters and 52.8 billion active per token. The roughly 4.96 TiB checkpoint is a base model, not a chat assistant, and ships under River’s own license."
+      fr: "River annonce 2 660 milliards de paramètres, dont 52,8 milliards actifs par jeton. Les poids de ce modèle de base, non préparé pour le dialogue, occupent environ 4,96 Tio et sont distribués sous licence River."
+    link: https://river.ai/river-1-base
+
+  - date: 2026-12-31
+    type: update
+    title:
+      en: "Alibaba introduces three hosted Qwen-Audio-4 models"
+      fr: "Alibaba lance trois modèles audio hébergés Qwen-Audio-4"
+    description:
+      en: "The family separates live conversation, transcription and speech generation. Qwen Cloud lists active Live sessions at $0.039 per minute on its international service."
+      fr: "La gamme sépare conversation en direct, transcription et synthèse vocale. Qwen Cloud affiche un tarif de 0,039 dollar par minute active pour Live sur son service international."
+    link: https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/
+
+  - date: 2026-12-29
+    type: update
+    title:
+      en: "VentureBeat surveys sensitive actions by production AI agents"
+      fr: "VentureBeat enquête sur les actions sensibles des agents IA en production"
+    description:
+      en: "Among 69 self-selected survey respondents reporting agents in production, 78% said at least one could take a sensitive action without human approval. The result is a directional signal, not a market-wide estimate."
+      fr: "Parmi 69 répondants volontaires déclarant des agents en production, 78 % disent qu’au moins un pouvait effectuer une action sensible sans validation humaine. Le résultat ne mesure pas la prévalence dans l’ensemble des entreprises."
+    link: https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval
+
   - date: 2026-12-27
     type: update
     title:
