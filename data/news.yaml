@@ -1,4 +1,44 @@
 news:
+  - date: 2026-12-29
+    type: update
+    title:
+      en: "FCA warns consumers about financial AI agent permissions"
+      fr: "La FCA alerte sur les autorisations des agents financiers"
+    description:
+      en: "The UK watchdog advises against sharing banking logins with personal AI agents. In a hypothetical £100 investment scenario, 12% of surveyed adults were comfortable delegating trades without approving each one."
+      fr: "Le régulateur britannique déconseille de partager ses identifiants bancaires avec un agent personnel. Dans un scénario hypothétique d’investissement de 100 livres, 12 % des adultes interrogés se déclarent à l’aise sans validation de chaque opération."
+    link: https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf
+
+  - date: 2026-12-29
+    type: update
+    title:
+      en: "InfoWorld makes the case for open-weight models on routine workloads"
+      fr: "InfoWorld défend les modèles à poids ouverts pour les tâches courantes"
+    description:
+      en: "An opinion piece argues for deploying downloadable model weights in a controlled environment for routine or high-volume tasks. It is an architecture argument, not a measure of adoption."
+      fr: "Une tribune défend le déploiement de modèles à poids téléchargeables dans un environnement maîtrisé pour des tâches courantes ou à fort volume. Elle présente un choix d’architecture, pas une mesure de l’adoption."
+    link: https://www.infoworld.com/article/4265419/open-weight-models-replace-cloud-llms.html
+
+  - date: 2026-12-29
+    type: update
+    title:
+      en: "Everli plans grocery ordering through personal AI agents"
+      fr: "Everli prépare la commande de courses par des agents IA personnels"
+    description:
+      en: "The Italian platform is developing an interface for third-party agents to compare offers and place orders. Everli’s human teams would handle fulfillment; the announcement does not mark general availability."
+      fr: "La plateforme italienne développe une interface pour que des agents tiers puissent comparer les offres et passer commande. Les équipes d’Everli assureraient la préparation et la livraison ; l’annonce ne vaut pas disponibilité générale."
+    link: https://www.pymnts.com/commerce/ecommerce/2026/everli-opens-online-grocery-network-to-ai-agents/
+
+  - date: 2026-12-29
+    type: update
+    title:
+      en: "TechCrunch examines the gap between inference and infrastructure costs"
+      fr: "TechCrunch analyse l’écart entre coûts d’inférence et d’infrastructure"
+    description:
+      en: "TechCrunch’s 2027 outlook contrasts potentially lower inference costs with continued power, data-center and financing costs. Interviewees disagree about the direction of GPU rental prices."
+      fr: "Dans ses perspectives 2027, TechCrunch oppose une baisse possible des coûts d’inférence aux coûts persistants d’énergie, de centres de données et de financement. Les intervenants divergent sur les prix de location des GPU."
+    link: https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+
   - date: 2027-01-01
     type: update
     title:
